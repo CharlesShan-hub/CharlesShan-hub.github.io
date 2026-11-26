@@ -24,7 +24,7 @@ comment:
 | `\r` | 回车符 | 回到行首（覆盖）  | `"abc\rde"` → `"dec"`     |
 | `\b` | 退格符 | 后退一格      | `"ab\bc"` → `"ac"`        |
 | `\f` | 换页符 | 换到下一页开头   | 用于打印机控制                   |
-* 案例：[escape-character-example](../../details/escape-character-example.md)
+* 案例：[escape-character-example](../../../details/escape-character-example.md)
 
 
 ## 常见问题与注意事项

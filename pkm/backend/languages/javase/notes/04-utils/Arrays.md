@@ -8,7 +8,7 @@ comment:
 
 # Arrays
 
-数组专题推荐浏览顺序：[array](../01-basic/array.md) 👉 本文
+数组专题推荐浏览顺序：[04-array](../01-basic/04-array.md) 👉 本文
 
 ---
 

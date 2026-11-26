@@ -20,6 +20,8 @@ comment:
 2. 可变头（Variable Header）：内容随报文类型而定，如报文标识符、主题名、属性。
 3. 载荷（Payload）：内容随报文类型而定，如消息内容、客户端 ID。
 
+![mqtt-packet](../assets/mqtt-packet.svg)
+
 ## 固定头（Fixed Header）
 
 ![mqtt-fixed-header](../assets/mqtt-fixed-header.webp)[1]

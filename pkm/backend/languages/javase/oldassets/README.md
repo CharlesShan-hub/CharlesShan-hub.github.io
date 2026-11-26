@@ -54,7 +54,7 @@ comment:
     * 30：（可跳过）Dos：exit 、 md 、 rd 、 del 、 type 、 copy、 echo、 move
     * 31~32：（可跳过）[第二章作业](../notes/stage1/第二章作业.md)
     * 33：（可跳过）内容梳理
-* 第 3 章：[02-variable-and-datatype](../notes/01-basic/02-variable-and-datatype.md)，[package](../notes/01-basic/package.md)，[coding](../notes/05-io/coding.md)
+* 第 3 章：[02-variable-and-datatype](../notes/01-basic/02-variable-and-datatype.md)，[package](../notes/01-basic/details/package.md)，[coding](../notes/05-io/coding.md)
 	* 34：（可跳过）变量原理：类型、名称、值
 	* 35：（可跳过）变量概念：声明、赋值
 	* 36：（可跳过）变量入门：int 、 double 、char 、 String 初识
@@ -66,7 +66,7 @@ comment:
 	* 42：（可跳过）浮点类型：float 、 double
 	* 43：浮点数细节：字面量默认是 double
 	* 44：浮点数细节： 0.3 陷阱，不要对小数做相等判断
-	* 45：JavaAPI文档：[package](../notes/01-basic/package.md)
+	* 45：JavaAPI文档：[package](../notes/01-basic/details/package.md)
 	* 46：（可跳过）char 可以放汉字，一些 sublime 快捷键
 	* 47：字符型细节：ascii 码，char 就是数字 可以直接运算
 	* 48：字符类型的本质：还是char 就是数字，[coding](../notes/05-io/coding.md)
@@ -77,7 +77,7 @@ comment:
 	* 57～58：基础数据类型与字符串相互转换，包装类
 	* 59～60：[第三章作业](../notes/stage1/第三章作业.md)
 	* 61：（可跳过）章末总结
-* 第 4 章：[operator](../notes/01-basic/operator.md)，[keyboard-input](../notes/04-utils/Scanner.md)
+* 第 4 章：[operator](../notes/01-basic/details/operator.md)，[keyboard-input](../notes/04-utils/Scanner.md)
 	* 62：（可跳过）运算符简介
 	* 63：除法、取摸、++
 	* 64：（重点）i++面试题
@@ -104,7 +104,7 @@ comment:
 	* 99～100：（重点）位运算详解
 	* 101：[第四章作业](../notes/stage1/第四章作业.md)
 	* 102：第三章总结
-* 第 5 章：[branch-control](../notes/01-basic/branch-control.md)
+* 第 5 章：[03-branch-control](../notes/01-basic/03-branch-control.md)
 	* 103：顺序控制
 	* 104~113：if 与 if-else，级联 if else，嵌套分支
 	* 114~116：switch基础用法和案例
@@ -123,7 +123,7 @@ comment:
 	* 146：return
 	* 147~152：[第五章作业](../notes/stage1/第五章作业.md)
 	* 153：总结
-* 第 6 章：[array](../notes/01-basic/array.md)，[排序](../notes/stage1/排序.md)，[查找](../notes/stage1/查找.md)
+* 第 6 章：[04-array](../notes/01-basic/04-array.md)，[排序](../notes/stage1/排序.md)，[查找](../notes/stage1/查找.md)
 	* 154：（可跳过）感慨
 	* 155：（可跳过）数组的必要性
 	* 156：（可跳过）数组的快速入门
@@ -148,7 +148,7 @@ comment:
 	* 182~183：二维数组细节
 	* 184~188：[第六章作业](../notes/stage1/第六章作业.md)
 	* 189：内容梳理
-* 第 7 章：[class-and-object-introduce](../notes/02-oop/class-and-object-introduce.md) ，[attributes-and-methods](../notes/02-oop/attributes-and-methods.md)，[recursion](../notes/01-basic/recursion.md)，[this](../notes/02-oop/this.md)
+* 第 7 章：[class-and-object-introduce](../notes/02-oop/class-and-object-introduce.md) ，[attributes-and-methods](../notes/02-oop/attributes-and-methods.md)，[recursion](../notes/01-basic/details/recursion.md)，[this](../notes/02-oop/this.md)
 	* 190：（可跳过）鼓励
 	* 191：（可跳过）类与对象的引出
 	* 192：（可跳过）类与对象的概述
@@ -186,7 +186,7 @@ comment:
 	* 245~250：this
 	* 251~261：[第七章作业](../notes/stage1/第七章作业.md)
 	* 262：内容梳理
-* 第 8 章：[package](../notes/01-basic/package.md)，[Access Modifiers](../notes/02-oop/access-modifiers.md)，[encapsulation](../notes/02-oop/encapsulation.md)，[extends](../notes/02-oop/extends.md)，[super](../notes/02-oop/super.md)，[polymorphism](../notes/02-oop/polymorphism.md)，[Object](../notes/02-oop/Object.md)，[断点调试](../notes/stage1/断点调试.md)
+* 第 8 章：[package](../notes/01-basic/details/package.md)，[Access Modifiers](../notes/02-oop/access-modifiers.md)，[encapsulation](../notes/02-oop/encapsulation.md)，[extends](../notes/02-oop/extends.md)，[super](../notes/02-oop/super.md)，[polymorphism](../notes/02-oop/polymorphism.md)，[Object](../notes/02-oop/Object.md)，[断点调试](../notes/stage1/断点调试.md)
 	* 263~271：IDEA软件
 	* 272~277：包
 	* 278~279：（重点）访问修饰符

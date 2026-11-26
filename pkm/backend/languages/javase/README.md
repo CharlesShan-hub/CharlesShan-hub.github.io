@@ -10,8 +10,8 @@ comment: Java SE 基础笔记：语法、OOP、集合、IO、多线程、JVM
 * Basic and Components
     * 👉 [01-java-intro](notes/01-basic/01-java-intro.md)：Java基础、Hello World等
     * 👉 [02-variable-and-datatype](notes/01-basic/02-variable-and-datatype.md)：变量与数据类型
-    * 👉 [03-Branch and Loop](notes/01-basic/branch-control.md)：分支与循环
-    * 👉 [04-array](notes/01-basic/array.md)：数组
+    * 👉 [03-Branch and Loop](notes/01-basic/03-branch-control.md)：分支与循环
+    * 👉 [04-array](notes/01-basic/04-array.md)：数组
 * OOP
     * 类与对象
         *  👉 [Introduction for Class and Object](notes/02-oop/class-and-object-introduce.md)：类与对象引入
@@ -65,3 +65,7 @@ comment: Java SE 基础笔记：语法、OOP、集合、IO、多线程、JVM
     * [Generic](notes/03-oop-advanced/generic.md)：泛型
     * [Collection](notes/03-oop-advanced/Collection.md)：集合
     * [Stream](notes/03-oop-advanced/stream.md)：stream流
+
+## 参考资料
+
+1. 老杜资料：[laodu-doc](notes/01-basic/assets/laodu-doc.md)

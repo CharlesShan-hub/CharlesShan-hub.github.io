@@ -7,7 +7,7 @@ comment:
 ---
 
 # JavaDoc
-![Java-basic-comment.excalidraw|500](../../assets/java-basic-javadoc.svg)
+![Java-basic-comment.excalidraw|500](../../../assets/java-basic-javadoc.svg)
 
 * 极简案例：[comment-detail](details/comment-detail.md)
 

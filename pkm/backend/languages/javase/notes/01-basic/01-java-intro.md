@@ -16,6 +16,6 @@ comment:
 * 👉 [Java 组成](details/component.md): JVM, JRE, JDK
 * 👉 [Java Path](details/path.md): Path/Classpath
 * 👉 [Hello World](details/hello-world.md): public class/class, main function, comment, `java`, `javac`
-* 👉 [Java Doc](javadoc.md): javadoc
-* 👉 [转义字符](escape-character.md): Escape Character, break line
-* 👉 [Package](package.md): 包
+* 👉 [Java Doc](details/javadoc.md): javadoc
+* 👉 [转义字符](details/escape-character.md): Escape Character, break line
+* 👉 [Package](details/package.md): 包

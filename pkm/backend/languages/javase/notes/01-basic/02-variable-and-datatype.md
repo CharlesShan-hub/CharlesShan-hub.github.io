@@ -22,7 +22,7 @@ comment: 变量、基本类型、进制，自动与强制类型转换规则
     * 👉 [boolean](details/boolean.md): 布尔型
     * 👉 [convert](details/convert.md): 类型转换
 * 运算符
-    * 👉 [operator](operator.md): 运算符概述
+    * 👉 [operator](details/operator.md): 运算符概述
     * 👉 [operator-basic](details/operator-basic.md): 基础运算符
     * 👉 [operator-compare](details/operator-compare.md): 比较运算符
     * 👉 [operator-logic](details/operator-logic.md): 逻辑运算符

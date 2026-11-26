@@ -1,7 +1,8 @@
 ---
-title:
+title: operator
 tags:
-date:
+  - note
+date: 2026-11-09
 comment:
 ---
 

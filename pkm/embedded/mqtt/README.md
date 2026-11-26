@@ -8,6 +8,8 @@ comment:
 
 # MQTT
 
+![mqtt-overview2](assets/mqtt-overview2.png)
+
 ## 学习笔记
 
 > 按照 MQTT5标准原文学习总结：
@@ -21,6 +23,7 @@ comment:
 | [第五章 安全](notes/chapter5.md)        | 低（当前阶段） | 规范本身就说这章是非规范性的，先跳过[](https://raw.githubusercontent.com/EtcFly/mqtt/refs/heads/master/mqtt/05-Security.md#1) |
 | [第六章 WebSocket](notes/chapter6.md) | 低       | 除非你的传输层要用 WebSocket，否则不看                                                                                    |
 | [第七章 符合性目标](notes/chapter7.md)     | 低       | 这是给实现者做认证用的，不是学习材料                                                                                          |
+
 ## 资料
 
 很多高质量的博客： https://www.hivemq.com/blog/
