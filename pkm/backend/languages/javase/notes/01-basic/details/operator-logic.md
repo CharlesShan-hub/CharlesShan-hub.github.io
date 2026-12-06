@@ -1,7 +1,8 @@
 ---
-title:
+title: operator-logic
 tags:
-date:
+  - note
+date: 2026-12-03
 comment:
 ---
 
@@ -9,14 +10,16 @@ comment:
 # 逻辑运算符
 
 ## 逻辑运算符分类
-> `&&`和`||`和C语言一样，就会短路。`$`和`|`就不会短路。
+> `&&`和`||`和C语言一样，就会短路。`&`和`|`就不会短路。
 
 - **逻辑与** `&`：非短路，两边都计算
-- **逻辑或** `|`：非短路，两边都计算  
+- **逻辑或** `|`：非短路，两边都计算
 - **逻辑异或** `^`：相同为false，不同为true
-- **逻辑非** `!`：取反
+- **逻辑非** `!`：取反，只能用于 boolean
 - **短路与** `&&`：左边为false则短路
 - **短路或** `||`：左边为true则短路
+
+> `&`、`|`、`^` 用在整型上是按位运算，见 [operator-bitwise](operator-bitwise.md)。
 
 
 ## 短路 vs 非短路
@@ -95,3 +98,5 @@ System.out.println(true ^ false);   // true
 System.out.println(false ^ true);   // true
 System.out.println(false ^ false);  // false
 ```
+
+整型参与时 `^` 是按位异或，自反性、加解密用途见 [operator-bitwise](operator-bitwise.md)。

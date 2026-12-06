@@ -7,7 +7,7 @@ comment:
 
 # StringBuffer & StringBuilder
 
-![StringBuilder-StringBuffer-drawing.excalidraw|1000](../../assets/StringBuilder-StringBuffer-drawing.excalidraw.md)
+![StringBuilder-StringBuffer-drawing.excalidraw|1000](assets/StringBuilder-StringBuffer-drawing.excalidraw.md)
 字符串专题阅读顺序：[String](../04-utils/String.md)  👉 本文
 
 ---

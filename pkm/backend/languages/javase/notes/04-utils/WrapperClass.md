@@ -8,7 +8,7 @@ comment:
 
 # 包装类
 
-![wrapper-drawing|1000](../../assets/wrapper-drawing.excalidraw.md)
+![wrapper-drawing|1000](assets/wrapper-drawing.excalidraw.md)
 
 ---
 ## 概述
@@ -231,7 +231,7 @@ public class IntegerTest05 {
 ---
 ## 包装类与 String
 
-![intParse](../../assets/intParse.png)
+![intParse](assets/intParse.png)
 
 ```java
 // 包装类 转 String

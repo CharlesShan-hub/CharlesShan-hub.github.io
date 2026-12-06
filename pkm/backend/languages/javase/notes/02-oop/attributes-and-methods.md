@@ -315,6 +315,10 @@ System.out.println("z2.age="+z2.age); //2
 
 > 方法重载和方法重写怎么区分？（我的理解）重载是 load，是不同的载入，同时存在了多份。重写是 write(ride)，之前的没了，变成了新的。
 
+## 递归
+
+* [recursion](assets/recursion.md)
+
 ---
 
 ## 构造器

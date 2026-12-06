@@ -77,7 +77,7 @@ comment:
 	* 57～58：基础数据类型与字符串相互转换，包装类
 	* 59～60：[第三章作业](../notes/stage1/第三章作业.md)
 	* 61：（可跳过）章末总结
-* 第 4 章：[operator](../notes/01-basic/details/operator.md)，[keyboard-input](../notes/04-utils/Scanner.md)
+* 第 4 章：[operator](../notes/01-basic/details/operator.md)，[keyboard-input](../notes/05-io/Scanner.md)
 	* 62：（可跳过）运算符简介
 	* 63：除法、取摸、++
 	* 64：（重点）i++面试题
@@ -93,7 +93,7 @@ comment:
 	* 80：运算符优先级（不用特别的背）
 	* 81~83：（可跳过）标识符规则和规范：[标识符规则与规范](../notes/stage1/标识符规则与规范.md)
 	* 84：（可跳过）关键字、保留字
-	* 85：（重要）键盘输入：[keyboard-input](../notes/04-utils/Scanner.md)
+	* 85：（重要）键盘输入：[keyboard-input](../notes/05-io/Scanner.md)
 	* 86：（重要）进制：[进制](../notes/stage1/进制.md)
 	* 87～89：（可跳过）二、八、十六进制转十进制
 	* 90～92：（可跳过）十进制转二、八、十六进制
@@ -148,7 +148,7 @@ comment:
 	* 182~183：二维数组细节
 	* 184~188：[第六章作业](../notes/stage1/第六章作业.md)
 	* 189：内容梳理
-* 第 7 章：[class-and-object-introduce](../notes/02-oop/class-and-object-introduce.md) ，[attributes-and-methods](../notes/02-oop/attributes-and-methods.md)，[recursion](../notes/01-basic/details/recursion.md)，[this](../notes/02-oop/this.md)
+* 第 7 章：[class-and-object-introduce](../notes/02-oop/class-and-object-introduce.md) ，[attributes-and-methods](../notes/02-oop/attributes-and-methods.md)，[recursion](../notes/02-oop/assets/recursion.md)，[this](../notes/02-oop/this.md)
 	* 190：（可跳过）鼓励
 	* 191：（可跳过）类与对象的引出
 	* 192：（可跳过）类与对象的概述

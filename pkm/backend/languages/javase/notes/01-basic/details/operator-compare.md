@@ -1,7 +1,8 @@
 ---
-title:
+title: operator-compare
 tags:
-date:
+  - note
+date: 2026-12-03
 comment:
 ---
 

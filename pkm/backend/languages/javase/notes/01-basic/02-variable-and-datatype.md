@@ -23,13 +23,14 @@ comment: 变量、基本类型、进制，自动与强制类型转换规则
     * 👉 [convert](details/convert.md): 类型转换
 * 运算符
     * 👉 [operator](details/operator.md): 运算符概述
-    * 👉 [operator-basic](details/operator-basic.md): 基础运算符
+    * 👉 [operator-arithmetic](details/operator-arithmetic.md): 算数运算符
     * 👉 [operator-compare](details/operator-compare.md): 比较运算符
     * 👉 [operator-logic](details/operator-logic.md): 逻辑运算符
+    * 👉 [operator-bitwise](details/operator-bitwise.md): 位运算符
     * 👉 [operator-assign](details/operator-assign.md): 赋值运算符、三目运算符
 * 后续扩展
     * 👉 [WrapperClass](../04-utils/WrapperClass.md): 包装类
-    * 👉 [Introduction to Scanner](../../details/scanner-intro.md)：Scanner 基本使用
+    * 👉 [Introduction to Scanner](../05-io/details/scanner-intro.md)：Scanner 基本使用
 
 ---
 

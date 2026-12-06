@@ -8,7 +8,7 @@ comment:
 
 # Java键盘输入
 
-![Java-basic-sacnner.excalidraw|1000](../../assets/java-basic-sacnner.excalidraw.md)
+![Java-basic-sacnner.excalidraw|1000](../05-io/assets/java-basic-sacnner.excalidraw.md)
 
 ---
 
@@ -18,7 +18,7 @@ comment:
 
 Scanner是Java中用于解析基本类型和字符串的文本扫描器，位于`java.util`包中。
 
-👉 [scanner-intro](../../details/scanner-intro.md)：Scanner基础实例
+👉 [scanner-intro](details/scanner-intro.md)：Scanner基础实例
 
 
 ### 主要特点

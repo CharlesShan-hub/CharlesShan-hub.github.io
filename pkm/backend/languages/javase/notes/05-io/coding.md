@@ -1,13 +1,14 @@
 ---
-title:
+title: coding
 tags:
-date:
+  - note
+date: 2026-12-01
 comment:
 ---
 
 # 字符编码
 
-![java-basic-code.excalidraw|1000](../../assets/java-basic-code.excalidraw.md)
+![567|java-basic-code.excalidraw](assets/java-basic-code.excalidraw.md)
 
 ---
 

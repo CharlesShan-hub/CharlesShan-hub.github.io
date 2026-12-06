@@ -2,23 +2,19 @@
 title: Javase
 tags:
   - catalog
-date: 2026-10-16
+date: 2026-12-02
 comment: Java SE 基础笔记：语法、OOP、集合、IO、多线程、JVM
 ---
 
 # Javase
 * Basic and Components
-    * 👉 [01-java-intro](notes/01-basic/01-java-intro.md)：Java基础、Hello World等
-    * 👉 [02-variable-and-datatype](notes/01-basic/02-variable-and-datatype.md)：变量与数据类型
-    * 👉 [03-Branch and Loop](notes/01-basic/03-branch-control.md)：分支与循环
-    * 👉 [04-array](notes/01-basic/04-array.md)：数组
+    * 👉 [01 Java Introduction](notes/01-basic/01-java-intro.md)：Java基础、Hello World等
+    * 👉 [02 Variable and Datatype](notes/01-basic/02-variable-and-datatype.md)：变量与数据类型
+    * 👉 [03 Branch and Loop](notes/01-basic/03-branch-control.md)：分支与循环
+    * 👉 [04 Array](notes/01-basic/04-array.md)：数组
 * OOP
-    * 类与对象
-        *  👉 [Introduction for Class and Object](notes/02-oop/class-and-object-introduce.md)：类与对象引入
-        * 👉 [Attributes and Methods](notes/02-oop/attributes-and-methods.md)：属性与成员方法
-        * 👉 [this](notes/02-oop/this.md)：this
-        * 👉 [Encapsulation](notes/02-oop/encapsulation.md)：封装与 JavaBean
-        * 👉 [Access Modifiers](notes/02-oop/access-modifiers.md)：访问修饰符
+    * 👉 [01 OOP Introduction](notes/02-oop/01-oop-basic.md)：类与对象、this、访问修饰符
+    * 👉 
     * 继承、多态与抽象
         * 👉 [extends](notes/02-oop/extends.md)：extends
         * 👉 [super](notes/02-oop/super.md)：super
@@ -42,11 +38,11 @@ comment: Java SE 基础笔记：语法、OOP、集合、IO、多线程、JVM
     * [Date](notes/04-utils/date.md)：日期类
     * [System](notes/04-utils/System.md)：系统类
     * [Random](notes/04-utils/Random.md)：随机数
-    * [Scanner](notes/04-utils/Scanner.md)：键盘输入
     * 👉 [Arrays](notes/04-utils/Arrays.md)：Comparator
 * IO and Network
+    * 👉 [Coding](notes/05-io/coding.md)：编码
+    * 👉 [Scanner](notes/05-io/Scanner.md)：键盘输入
     * [File](notes/05-io/File.md)：文件
-    * [Coding](notes/05-io/coding.md)：编码
     * [IO Stream](notes/05-io/io-stream.md)：IO流
     * [Commons IO](notes/05-io/common-io.md)：第三方IO工具
     * [network](notes/05-io/network.md)：网络

@@ -26,7 +26,7 @@ comment:
     2. 一个类中最多只有一句 package
     3. import 指令位置放在 package 的下面，在类定义前面,可以有多句且没有顺序要求
 5. 常见的包
-    1. `java.lang.*`：基本包，默认已经引入
+    1. `java.lang.*`：基本包，默认已经引入
     2. `java.util.*`：系统提供的工具包，工具类，使用 `Scanner`
     3. `java.net.*`：网络包，用于网络开发。
     4. `java.awt.*`：用于做 Java 的界面开发，GUI。

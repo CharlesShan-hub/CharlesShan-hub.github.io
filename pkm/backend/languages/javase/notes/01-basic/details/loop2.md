@@ -57,7 +57,3 @@ for (int j = 0; j < 4; j++) {
 ## 3. return
 
 跳出所在方法，结束方法的执行。
-
-## 4. 递归
-
-* [Recursion](recursion.md)：递归

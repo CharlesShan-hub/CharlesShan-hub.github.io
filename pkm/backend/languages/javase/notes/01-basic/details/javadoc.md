@@ -7,7 +7,10 @@ comment:
 ---
 
 # JavaDoc
-![Java-basic-comment.excalidraw|500](../../../assets/java-basic-javadoc.svg)
+
+> AI 时代不是 Javadoc 的黄昏，而是它从“可有可无的礼貌”变成了“人机协作的接口文档”。真正该淘汰的是那些格式化的废话注释（@author、@date、`// 构造方法` 这种），该留的是语义和契约。
+
+![Java-basic-comment.excalidraw|500](../assets/java-basic-javadoc.svg)
 
 * 极简案例：[comment-detail](details/comment-detail.md)
 
@@ -15,7 +18,7 @@ comment:
 * **语法**：`/** 文档注释 */`
 * **特点**：特殊的注释格式，用于生成HTML格式的API文档
 * **用途**：类、接口、方法、字段的正式文档
-* **命令**：[javadoc](details/command-javadoc.md)，但现在已经不用这个工具了，有更好的封装
+* **命令**：[javadoc](details/command-javadoc.md)
 
 常用标签
 

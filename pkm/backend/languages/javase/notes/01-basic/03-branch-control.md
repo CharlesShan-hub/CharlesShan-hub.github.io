@@ -8,7 +8,7 @@ comment:
 
 # 专题：Java控制结构
 
-![Java-basic-branchs|700](../../assets/java-basic-branchs.svg)
+![Java-basic-branchs|700](assets/java-basic-branchs.svg)
 
 ## 控制结构选择指南
 
@@ -25,7 +25,6 @@ comment:
     * break
     * continue
     * return
-    * 递归
 
 ## 最佳实践
 

@@ -35,14 +35,87 @@ Java9经过4次推迟，历经曲折的Java9最终在2017年9月21日发布，�
 ## jShell命令
 
 jShell命令是Java9引进的新特性，像Python和Scala之类的语言早就有交互式编程环境REPL (read-evaluate-print-loop)，以交互式的方式对语句和表达式进行求值。开发者只需要输入一些代码，就可以在编译前获得对程序的反馈。而之前的Java 版本要想执行代码，必须创建文件、声明类、提供测试方法方可实现。
-我们打开DOS命令窗口，然后输入jshell，就能进入交互式编程环境REPL，如下图所示：
-![java-new-jshell-start](../assets/java-new-jshell-start.png)
+我们打开DOS命令窗口，然后输入jshell，就能进入交互式编程环境REPL，如下所示：
+```shell
+> jshell
+|  Welcome to JShell -- Version 17.0.20.1
+|  For an introduction type: /help intro
+
+jshell>
+```
+
 通过jShell命令，我们能够定义一些变量，并执行相关的运算操作，如下图所示：
 ![java-new-jshell-var](../assets/java-new-jshell-var.png)
 通过jShell命令，我们能够定义方法，并执行调用方法的操作，如下图所示：
 ![java-new-jshell-method](../assets/java-new-jshell-method.png)
 想要查看JShell提供的所有指令，则直接输入“/help”即可，如下图所示：
-![java-new-jshell-help](../assets/java-new-jshell-help.png)
+```shell
+
+jshell> /help
+|  Type a Java language expression, statement, or declaration.
+|  Or type one of the following commands:
+|  /list [<name or id>|-all|-start]
+|       list the source you have typed
+|  /edit <name or id>
+|       edit a source entry
+|  /drop <name or id>
+|       delete a source entry
+|  /save [-all|-history|-start] <file>
+|       Save snippet source to a file
+|  /open <file>
+|       open a file as source input
+|  /vars [<name or id>|-all|-start]
+|       list the declared variables and their values
+|  /methods [<name or id>|-all|-start]
+|       list the declared methods and their signatures
+|  /types [<name or id>|-all|-start]
+|       list the type declarations
+|  /imports
+|       list the imported items
+|  /exit [<integer-expression-snippet>]
+|       exit the jshell tool
+|  /env [-class-path <path>] [-module-path <path>] [-add-modules <modules>] ...
+|       view or change the evaluation context
+|  /reset [-class-path <path>] [-module-path <path>] [-add-modules <modules>]...
+|       reset the jshell tool
+|  /reload [-restore] [-quiet] [-class-path <path>] [-module-path <path>]...
+|       reset and replay relevant history -- current or previous (-restore)
+|  /history [-all]
+|       history of what you have typed
+|  /help [<command>|<subject>]
+|       get information about using the jshell tool
+|  /set editor|start|feedback|mode|prompt|truncation|format ...
+|       set configuration information
+|  /? [<command>|<subject>]
+|       get information about using the jshell tool
+|  /!
+|       rerun last snippet -- see /help rerun
+|  /<id>
+|       rerun snippets by ID or ID range -- see /help rerun
+|  /-<n>
+|       rerun n-th previous snippet -- see /help rerun
+|
+|  For more information type '/help' followed by the name of a
+|  command or a subject.
+|  For example '/help /list' or '/help intro'.
+|
+|  Subjects:
+|
+|  intro
+|       an introduction to the jshell tool
+|  keys
+|       a description of readline-like input editing
+|  id
+|       a description of snippet IDs and how use them
+|  shortcuts
+|       a description of keystrokes for snippet and command completion,
+|       information access, and automatic code generation
+|  context
+|       a description of the evaluation context options for /env /reload and /reset
+|  rerun
+|       a description of ways to re-evaluate previously entered snippets
+
+```
 想要查看书写的所有代码，则直接输入“/list”指令即可，如下图所示：
 ![java-new-jshell-list](../assets/java-new-jshell-list.png)
 想要查看定义的所有变量，则直接输入“/vars”指令即可，如下图所示：

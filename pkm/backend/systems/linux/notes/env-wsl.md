@@ -9,7 +9,7 @@ printf "\n[interop]\nappendWindowsPath = false\n" | sudo tee -a /etc/wsl.conf
 wsl --shutdown
 ```
 
-python使用pixi，其余都是用mise
+python使用pixi，其余都是用[mise](mise.md)
 
 ```shell
 curl -fsSL https://mise.run | sh

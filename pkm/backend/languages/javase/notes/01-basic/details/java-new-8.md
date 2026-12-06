@@ -2,7 +2,7 @@
 title: java-new-8
 tags:
   - note
-date: 2026-10-09
+date: 2026-11-26
 comment:
 ---
 
@@ -10,13 +10,14 @@ comment:
 
 
 ## Optional API
-在Java8以前，Java程序员操作对象时，为了避免错误引用null造成的空指针异常，往往需要一系列繁杂冗余的判空操作，增加了许多重复代码，降低了代码可读性，于是Java 8引入Optional类，优雅简洁的对null值进行处理，从而避免出现空指针异常（NullPointerException）。
-本质上，Optional 类是一个包含有可选值的包装类，这意味着 Optional 类中既可以含有对象也可以为null。
+在Java8以前，Java程序员操作对象时，为了避免错误引用null造成的空指针异常，往往需要一系列繁杂冗余的判空操作，增加了许多重复代码，降低了代码可读性，于是Java 8引入Optional类，优雅简洁的对`null`值进行处理，从而避免出现空指针异常（NullPointerException）。
+本质上，Optional 类是一个包含有可选值的包装类，这意味着 **Optional 类中既可以含有对象也可以为`null`**。
 
 ### 创建Optional对象
-使用Optional类提供的of()和ofNullable() 静态方法来创建包含值的Optioanal实例。
-如果将null当作参数传进去of()会抛出空指针异常，如果将null当作参数传进去 ofNullable() 就不会抛出空指针异常。
-因此当对象可能存在或者不存在，应该使用 ofNullable()方法来创建Optional实例。
+使用Optional类提供的`of()`和`ofNullable()` 静态方法来创建包含值的Optioanal实例。
+如果将`null`当作参数传进去`of()`会抛出空指针异常，如果将`null`当作参数传进去 `ofNullable()` 就不会抛出空指针异常。
+因此当对象可能存在或者不存在，应该使用 `ofNullable()` 方法来创建Optional实例。
+
 【示例】创建一个Optional实例
 
 ```java

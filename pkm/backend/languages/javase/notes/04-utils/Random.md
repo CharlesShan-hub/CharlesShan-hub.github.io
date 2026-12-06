@@ -7,7 +7,7 @@ comment:
 
 # Random
 
-![1000](../../assets/java-basic-random.excalidraw.md)
+![1000](assets/java-basic-random.excalidraw.md)
 ```java
 import java.util.Random;
 import java.util.concurrent.ThreadLocalRandom;

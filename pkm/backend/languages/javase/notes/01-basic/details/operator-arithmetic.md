@@ -1,7 +1,8 @@
 ---
-title:
+title: operator-arithmetic
 tags:
-date:
+  - note
+date: 2026-12-01
 comment:
 ---
 
@@ -110,5 +111,9 @@ j = ++j;  // 结果：j = 2
     1. `j = j + 1;`     // j = 2
     2. `temp = j;`      // temp = 2
     3. `j = temp;`      // j = 2
+
+> 所以为什么 `i = i++;`的时候，不变，是因为直觉上先赋值是给i赋值的，但其实是给中间变量temp赋值了，++了之后，temp还是原来的内容，所以最后`i=temp` 的时候把++完的i覆盖了。（这次是真懂了）
+
+通过`javap`命令去更深入的看`++`：[command-javap](command-javap.md)
 
 **参考资料**：[自增运算符详细讲解](https://www.bilibili.com/video/BV1a5411y77c?p=52)

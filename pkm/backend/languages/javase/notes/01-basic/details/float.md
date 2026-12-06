@@ -1,7 +1,8 @@
 ---
-title:
+title: float
 tags:
-date:
+  - note
+date: 2026-12-01
 comment:
 ---
 

@@ -1,11 +1,16 @@
 ---
-title:
+title: identifier
 tags:
-date:
+  - note
+date: 2026-12-01
 comment:
 ---
 
 # 标识符
+
+## 什么是标识符
+
+在Java中，标识符是**用来给变量、方法、类和包等命名的字符序列**。
 
 ## 可以标识以下内容
 1. 变量（Variable）
@@ -44,3 +49,4 @@ comment:
 4. 常量名：全部大写，每个单词用下划线连接。（`LOGIN_SUCCESS`，`SYSTEM_ERROR`）
 5. 包名：全部小写
 6. 代码规范：👉[Google规范](http://doc.vrd.net.cn/codingstyle/google-java-styleguide-zh.pdf)，👉[JLS](https://docs.oracle.com/javase/specs/jls/se21/html/)
+7. 阿里命名：[naming-style](../../../../../specs/alibaba/coding-conventions/naming-style.md)

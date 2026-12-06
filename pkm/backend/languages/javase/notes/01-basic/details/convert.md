@@ -2,7 +2,7 @@
 title: 类型转换
 tags:
   - note
-date: 2026-10-06
+date: 2026-12-01
 comment:
 ---
 
@@ -69,7 +69,20 @@ char
     byte e = (byte) temp;
     ```
 
-3. **char与byte/short的特殊关系**
+3. **byte/short运算会自动提升精度**
+
+    ```java
+    byte age = 20;
+    byte age2 = 30;
+    // age + age2 的结果是int类型
+    int sum = age + age2;
+    // 错误：已经不是byte了
+    // byte sums = age + age2;
+    // 只能采用手动向下转型转下来
+    byte sums = (byte)(age + age2);
+    ```
+
+4. **char与byte/short的特殊关系**：两个方向都要显式强转 ，因为**符号性变了**，编译器不敢自动转
 
     ```java
     // 正确：char可以直接保存整数常量
@@ -80,15 +93,6 @@ char
 
     // 正确：强制转换
     char h = (char) a;
-    ```
-
-4. **byte/short运算会自动提升精度**
-
-    ```java
-    byte age = 20;
-    byte age2 = 30;
-    // age + age2 的结果是int类型
-    int sum = age + age2;
     ```
 
 5. **boolean不参与转换**

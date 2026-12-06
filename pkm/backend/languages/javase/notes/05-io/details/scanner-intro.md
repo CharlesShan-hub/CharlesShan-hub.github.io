@@ -41,4 +41,4 @@ public class KeyboardInputDemo {
 }
 ```
 
-* 下一步：[Scanner详解](../notes/04-utils/Scanner.md)
+* 下一步：[Scanner详解](../Scanner.md)

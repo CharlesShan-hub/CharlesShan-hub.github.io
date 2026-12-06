@@ -15,6 +15,7 @@ comment:
 * javase
 	* strictfp关键字
 	* 多线程：volatile
+	* 很多java新版本特性可以学习（按照[version](backend/languages/javase/notes/01-basic/details/version.md)）
 * dip
     * 笔记整理（目前很多内容还没从gitbook弄回来）
 * minecraft

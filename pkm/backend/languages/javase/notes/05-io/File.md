@@ -1,7 +1,8 @@
 ---
-title:
+title: File
 tags:
-date:
+  - note
+date: 2026-12-02
 comment:
 ---
 

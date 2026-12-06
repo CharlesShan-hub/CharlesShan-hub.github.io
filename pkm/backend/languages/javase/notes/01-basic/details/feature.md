@@ -1,7 +1,8 @@
 ---
-title:
+title: feature
 tags:
-date:
+  - note
+date: 2026-11-27
 comment:
 ---
 

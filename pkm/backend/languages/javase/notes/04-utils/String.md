@@ -7,7 +7,7 @@ comment:
 
 # String
 
-![String-drawing|1000](../../assets/String-drawing.excalidraw.md)
+![String-drawing|1000](assets/String-drawing.excalidraw.md)
 
 字符串专题阅读顺序：本文 👉 [StringBuilder-and-StringBuffer](StringBuilder-and-StringBuffer.md)
 
