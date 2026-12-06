@@ -18,4 +18,4 @@ comment:
 
 ## 书目
 
-- [方法论](discourse-on-the-method/README.md)
+- [谈谈方法](discourse-on-the-method/README.md)

@@ -1,11 +1,10 @@
 ---
-title: 方法论
+title: 谈谈方法
 tags:
   - note
-date:
+date: 2026-12-03
 comment:
 ---
 
-# 方法论
-
+# 谈谈方法
 ## 笔记
