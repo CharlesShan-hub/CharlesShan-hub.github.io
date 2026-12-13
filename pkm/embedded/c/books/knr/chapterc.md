@@ -10,7 +10,9 @@ comment:
 # Appendix C - Summary of Changes
 
 Since the publication of the first edition of this book, the definition of the C language has undergone changes. Almost all were extensions of the original language, and were carefully designed to remain compatible with existing practice; some repaired ambiguities in the original description; and some represent modifications that change existing practice. Many of the new facilities were announced in the documents accompanying compilers available from AT&T, and have subsequently been adopted by other suppliers of C compilers. More recently, the ANSI committee standardizing the language incorporated most of the changes, and also introduced other significant modifications. Their report was in part participated by some commercial compilers even before issuance of the formal C standard. 
-自本书第一版出版以来，C 语言的定义经历了许多变化。其中绝大多数是对原有语言的扩充，并且经过精心设计以保持与已有实践的兼容；一些修复了原始描述中的歧义；还有一些则代表了对已有实践的改变。许多新特性是在 AT&T 提供的编译器所附带的文档中宣布的，随后被其他 C 编译器供应商采纳。最近，负责将该语言标准化的 ANSI 委员会吸纳了其中的大部分变化，同时还引入了其他一些重要的修改。在正式的 C 标准发布之前，他们的报告已经有部分被一些商业编译器所实现。
+自本书第一版出版以来，C 语言的定义经历了许多变化。其中绝大多数是对原有语言的扩充，并且经过精心设计以保持与已有实践的兼容；一些修复了原始描述中的歧义；还有一些则代表了对已有实践的改变。许多新特性是在 AT&T （1）提供的编译器所附带的文档中宣布的，随后被其他 C 编译器供应商采纳。最近，负责将该语言标准化的 ANSI 委员会吸纳了其中的大部分变化，同时还引入了其他一些重要的修改。在正式的 C 标准发布之前，他们的报告已经有部分被一些商业编译器所实现。
+
+> 1. AT&T（美国电话电报公司）是一家拥有超过140年历史的美国电信巨头，由电话发明者亚历山大·格拉汉姆·贝尔于1877年创立，其前身是贝尔电话公司。这家公司不仅奠定了现代通信产业的基础，其旗下著名的贝尔实验室更是C语言和UNIX操作系统的诞生地，对计算机科学的发展产生了深远影响。
 
 This Appendix summarizes the differences between the language defined by the first edition of this book, and that expected to be defined by the final standard. It treats only the language itself, not its environment and library; although these are an important part of the standard, there is little to compare with, because the first edition did not attempt to prescribe an environment or library. 
 本附录总结了本书第一版所定义的语言与最终标准预期定义的语言之间的差异。它只涉及语言本身，而不涉及语言的环境和库；尽管环境和库是标准的重要组成部分，但没有什么可比较的，因为第一版并没有试图规定环境和库。

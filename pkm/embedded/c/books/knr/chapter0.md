@@ -13,7 +13,7 @@ The computing world has undergone a revolution since the publication of The C Pr
 自1978年《C程序设计语言》出版以来，计算领域经历了一场革命。大型计算机变得更为庞大，而个人计算机的性能已能与十年前的大型机相媲美。在此期间，C语言也发生了变化，尽管变化幅度不大，并且它已远远超出了其作为UNIX操作系统语言的起源，广泛传播开来。
 
 The growing popularity of C, the changes in the language over the years, and the creation of compilers by groups not involved in its design, combined to demonstrate a need for a more precise and more contemporary definition of the language than the first edition of this book provided. In 1983, the American National Standards Institute (ANSI) established a committee whose goal was to produce "an unambiguous and machine-independent definition of the language C", while still retaining its spirit. The result is the ANSI standard for C. 
-C语言的日益普及、语言多年来的演变，以及未参与其设计的团体开发出编译器，这些因素共同表明，需要比本书第一版提供的更为精确和更具现代性的语言定义。1983年，美国国家标准协会（ANSI）成立了一个委员会，其目标是制定“一份明确且与机器无关的C语言定义”，同时保留其精神。其结果就是ANSI C标准。
+C语言的日益普及、语言多年来的演变，以及未参与其设计的团体开发出编译器，这些因素共同表明，需要比本书第一版提供的更为精确和更具现代性的语言定义。**1983年**，**美国国家标准协会（ANSI）** 成立了一个委员会，其目标是制定“一份明确且与机器无关的C语言定义”，同时保留其精神。其结果就是**ANSI C标准**。
 
 The standard formalizes constructions that were hinted but not described in the first edition, particularly structure assignment and enumerations. It provides a new form of function declaration that permits cross-checking of definition with use. It specifies a standard library, with an extensive set of functions for performing input and output, memory management, string manipulation, and similar tasks. It makes precise the behavior of features that were not spelled out in the original definition, and at the same time states explicitly which aspects of the language remain machine-dependent. 
 该标准将第一版中有所暗示但未加以描述的结构形式化了，特别是结构赋值和枚举。它提供了一种新形式的函数声明，允许对定义和使用进行交叉检查。它规定了一个标准库，其中包含一组丰富的函数，用于执行输入输出、内存管理、字符串操作以及类似任务。它精确规定了原定义中未明确说明的特性行为，同时明确指出了语言中哪些方面仍与机器相关。
@@ -22,7 +22,7 @@ This Second Edition of The C Programming Language describes C as defined by the 
 《C程序设计语言》第二版所描述的C语言，以ANSI标准为依据。虽然我们指出了语言演变之处，但决定完全采用新形式来书写。在大多数情况下，这并无显著差异；最明显的变化是函数声明和定义的新形式。现代编译器已支持标准中的大部分特性。
 
 We have tried to retain the brevity of the first edition. C is not a big language, and it is not well served by a big book. We have improved the exposition of critical features, such as pointers, that are central to C programming. We have refined the original examples, and have added new examples in several chapters. For instance, the treatment of complicated declarations is augmented by programs that convert declarations into words and vice versa. As before, all examples have been tested directly from the text, which is in machine-readable form. 
-我们力求保持第一版的简洁性。C语言并非一种庞大的语言，因此也不适合用一本厚重的书来阐述。我们改进了对指针等关键特性（这些是C语言编程的核心）的阐述。我们优化了原有示例，并在几个章节中增加了新示例。例如，关于复杂声明的处理部分，增加了将声明转换为文字描述以及反向转换的程序作为补充。与以往一样，所有示例均直接根据机器可读形式的文本进行了测试。
+我们力求保持第一版的简洁性。**C语言并非一种庞大的语言，因此也不适合用一本厚重的书来阐述**。我们改进了对指针等关键特性（这些是C语言编程的核心）的阐述。我们优化了原有示例，并在几个章节中增加了新示例。例如，关于复杂声明的处理部分，增加了将声明转换为文字描述以及反向转换的程序作为补充。与以往一样，所有示例均直接根据机器可读形式的文本进行了测试。
 
 Appendix A, the reference manual, is not the standard, but our attempt to convey the essentials of the standard in a smaller space. It is meant for easy comprehension by programmers, but not as a definition for compiler writers -- that role properly belongs to the standard itself. Appendix B is a summary of the facilities of the standard library. It too is meant for reference by programmers, not implementers. Appendix C is a concise summary of the changes from the original version. 
 附录A（参考手册）并非标准本身，而是我们尝试在较短的篇幅中传达标准要点的内容。它旨在便于程序员理解，但并非作为编译器编写者的定义——该角色理应由标准本身承担。附录B是标准库功能的摘要，同样供程序员参考而非实现者使用。附录C则简要总结了与原版本的变更之处。

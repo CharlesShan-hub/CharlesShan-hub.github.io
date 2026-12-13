@@ -44,7 +44,7 @@ else
 
 ## 6. 3 字符函数库 cctype
 
-* [ctypes](../../c/library/ctypes.md)
+* [ctype](../../c/library/ctype.md)
 
 ***
 

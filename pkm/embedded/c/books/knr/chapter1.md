@@ -2,8 +2,8 @@
 title: K&R C Chapter 1
 tags:
   - book
-date: 2026-10-06
-comment:
+date: 2026-12-09
+comment: 完成！
 ---
 
 
@@ -61,7 +61,7 @@ On other systems, the rules will be different; check with a local expert.
 在其他系统上，规则会有所不同；请咨询当地的专家。
 
 Now, for some explanations about the program itself. A C program, whatever its size, consists of functions and variables. A function contains statements that specify the computing operations to be done, and variables store values used during the computation. C functions are like the subroutines and functions in Fortran or the procedures and functions of Pascal. Our example is a function named main. Normally you are at liberty to give functions whatever names you like, but"main" is special - your program begins executing at the beginning of main. This means that every program must have a main somewhere. 
-现在，对程序本身做一些解释。C语言程序，无论其规模大小，都由函数和变量组成。函数包含用于指定要执行的计算操作的语句，而变量则存储计算过程中使用的值。C语言中的函数类似于Fortran中的子例程和函数，或Pascal中的过程和函数。我们的示例是一个名为`main`的函数。通常，您可以随意为函数起任何名字，但`main`是特殊的——您的程序是从`main`函数的开头开始执行的。这意味着每个程序都必须在某个地方有一个`main`函数。
+现在，对程序本身做一些解释。**C语言程序，无论其规模大小，都由函数和变量组成**。函数包含用于指定要执行的计算操作的语句，而变量则存储计算过程中使用的值。C语言中的函数类似于Fortran中的子例程和函数，或Pascal中的过程和函数。我们的示例是一个名为`main`的函数。通常，您可以随意为函数起任何名字，但`main`是特殊的——您的程序是从`main`函数的开头开始执行的。这意味着每个程序都必须在某个地方有一个`main`函数。
 
 main will usually call other functions to help perform its job, some that you wrote, and others from libraries that are provided for you. The first line of the program, 
 `main` 通常会调用其他函数来帮助完成其工作，有些是您自己编写的，有些则是从为您提供的库中调用的。程序的第一行，
@@ -123,9 +123,10 @@ main()
     printf("world");
     printf("\n");
 }
+```
 
 to produce identical output. 
-```
+来创建相同的输出。
 
 Notice that \n represents only a single character. An escape sequence like \n provides a general and extensible mechanism for representing hard-to-type or invisible characters. Among the others that C provides are \t for tab, \b for backspace, \" for the double quote and \\ for the backslash itself. There is a complete list in Section 2.3 
 注意，`\n`只代表一个字符。像`\n`这样的转义序列提供了一种通用且可扩展的机制，用于表示难以输入或不可见的字符。C语言提供的其他转义序列包括`\t`（制表符）、`\b`（退格符）、`\"`（双引号）和`\\`（反斜杠本身）。完整列表见第2.3节。
@@ -139,25 +140,25 @@ Exercise 1-2. Experiment to find out what happens when prints's argument string 
 ## 1.2 Variables and Arithmetic Expressions
 
 The next program uses the formula C=(5/9)( F-32) to print the following table of Fahrenheit temperatures and their centigrade or Celsius equivalents: 
-下一个程序使用公式 C=(5/9)(F-32) 来打印华氏温度及其对应的摄氏温度对照表：
+下一个程序使用公式 $C=(5/9)(F-32)$ 来打印华氏温度及其对应的摄氏温度对照表：
 
 ```txt
-1 -17  
-20 -6  
-40 4  
-60 15  
-80 26  
-100 37  
-120 48  
-140 60  
-160 71  
-180 82  
-200 93  
-220 104  
-240 115  
-260 126  
-280 137  
-300 148 
+0       -17
+20      -6
+40      4
+60      15
+80      26
+100     37
+120     48
+140     60
+160     71
+180     82
+200     93
+220     104
+240     115
+260     126
+280     137
+300     148
 ```
 
 The program itself still consists of the definition of a single function named main. It is longer than the one that printed"hello, world", but not complicated. It introduces several new ideas, including comments, declarations, variables, arithmetic expressions, loops , and formatted output. 
@@ -184,9 +185,12 @@ main()
         fahr = fahr + step;
     }
 }
+```
 
 The two lines
+这两行
 
+```c
 /* print Fahrenheit-Celsius table
     for fahr = 0, 20, ..., 300 */ 
 ```
@@ -211,7 +215,7 @@ The size of these objects is also machine-dependent. There are also arrays, stru
 Computation in the temperature conversion program begins with the assignment statements 
 温度转换程序中的计算从赋值语句开始。
 
-```txt
+```c
 lower = 0;
 upper = 300;
 step = 20; 
@@ -223,7 +227,7 @@ which set the variables to their initial values. Individual statements are termi
 Each line of the table is computed the same way, so we use a loop that repeats once per output line; this is the purpose of the while loop 
 表格中的每一行都以相同的方式计算，因此我们使用一个循环，每输出一行就重复执行一次；这就是 `while` 循环的用途。
 
-```hcl
+```c
 while (fahr <= upper) {
     ...
 } 
@@ -235,30 +239,32 @@ The while loop operates as follows: The condition in parentheses is tested. If i
 The body of a while can be one or more statements enclosed in braces, as in the temperature converter, or a single statement without braces, as in 
 `while` 循环的循环体可以是用花括号括起来的一条或多条语句（如温度转换程序中的那样），也可以是单独一条不带花括号的语句（如下例所示）：
 
-```txt
+```c
 while (i < j)
     i = 2 * i; 
 ```
 
-In either case, we will always indent the statements controlled by the while by one tab stop (which we have shown as four spaces) so you can see at a glance which statements are inside the loop. The indentation emphasizes the logical structure of the program. Although C compilers do not care about how a program looks, proper indentation and spacing are critical in making programs easy for people to read. We recommend writing only one statement per line, and using blanks around operators to clarify grouping. The position of braces is less important, although people hold passionate beliefs. We have chosen one of several popular styles. Pick a style that suits you, then use it consistently. 
-无论采用哪种方式，我们都会将 `while` 控制的语句缩进一个制表位（我们在这里用四个空格表示），这样你一眼就能看出哪些语句属于循环内部。缩进能够突出程序的逻辑结构。虽然C编译器并不关心程序的外观，但恰当的缩进和间距对于编写易于阅读的程序至关重要。我们建议每行只写一条语句，并在运算符周围使用空格来明确分组。花括号的位置虽然不那么重要，但人们对此有着强烈的个人偏好。我们在这里选用了一种较为流行的风格。你可以选择一种适合你自己的风格，然后始终如一地使用它。
+In either case, wecwill always indent the statements controlled by the while by one tab stop (which we have shown as four spaces) so you can see at a glance which statements are inside the loop. The indentation emphasizes the logical structure of the program. Although C compilers do not care about how a program looks, proper indentation and spacing are critical in making programs easy for people to read. We recommend writing only one statement per line, and using blanks around operators to clarify grouping. The position of braces is less important, although people hold passionate beliefs. We have chosen one of several popular styles. Pick a style that suits you, then use it consistently. 
+无论采用哪种方式，我们都会将 `while` 控制的语句**缩进一个制表位（我们在这里用四个空格表示）**，这样你一眼就能看出哪些语句属于循环内部。缩进能够突出程序的逻辑结构。虽然C编译器并不关心程序的外观，但恰当的缩进和间距**对于编写易于阅读的程序至关重要**。我们建议每行只写一条语句，并在运算符周围使用空格来明确分组。花括号的位置虽然不那么重要，但人们对此有着强烈的个人偏好。我们在这里选用了一种较为流行的风格。你可以选择一种适合你自己的风格，然后始终如一地使用它。
 
 Most of the work gets done in the body of the loop. The Celsius temperature is computed and assigned to the variable celsius by the statement 
 循环体内部完成了大部分工作。摄氏温度通过以下语句计算并赋值给变量 `celsius`：
 
-$$
-\text { celsius } = 5 * (\text { fahr - 32 }) / 9;
-$$
+```c
+celsius = 5 * (fahr - 32) / 9;
+```
 
 The reason for multiplying by 5 and dividing by 9 instead of just multiplying by 5/9 is that in C, as in many other languages, integer division truncates: any fractional part is discarded. Since 5 and 9 are integers. 5/9 would be truncated to zero and so all the Celsius temperatures would be reported as zero. 
 之所以先乘以5再除以9，而不是直接乘以5/9，是因为在C语言（以及许多其他语言）中，整数除法会截断：任何小数部分都会被丢弃。由于5和9都是整数，5/9的结果会被截断为0，这样所有摄氏温度都会被报告为0。
 
+> 所以书里这么做的原因恰恰是：**正因为全是整数，才必须小心运算顺序，否则会被 `5/9 = 0` 坑惨**。这也算是给你提前打的预防针——C 不会自动帮你把整数运算“升级”成小数运算，一切都要自己心里有数。(这里是为了演示的必要，后边就变成浮点数了)
+
 This example also shows a bit more of how printf works. printf is a general-purpose output formatting function, which we will describe in detail in Chapter 7. Its first argument is a string of characters to be printed, with each % indicating where one of the other (second, third, ...) arguments is to be substituted, and in what form it is to be printed. For instance, %d specifies an integer argument, so the statement 
 这个例子还展示了 `printf` 更多的用法。`printf` 是一个通用的输出格式化函数，我们将在第7章中详细描述。它的第一个参数是一个待打印的字符串，其中的每个 `%` 表示其他（第二个、第三个……）参数中的一个将在何处被替换，以及以何种形式打印。例如，`%d` 指定一个整型参数，因此语句：
 
-$$
-\text { printf } (" \% d \backslash t \% d \backslash n", f a h r, c e l s i u s);
-$$
+```c
+printf("%d\t%d\n", fahr, celsius);
+```
 
 causes the values of the two integers fahr and celsius to be printed, with a tab (\t) between them. 
 使两个整数 `fahr` 和 `celsius` 的值被打印出来，并在它们之间带有一个制表符（`\t`）。
@@ -275,7 +281,7 @@ In order to concentrate on C itself, we don't talk much about input and output u
 There are a couple of problems with the temperature conversion program. The simpler one is that the output isn't very pretty because the numbers are not right-justified. That's easy to fix; if we augment each %d in the printf statement with a width, the numbers printed will be right-justified in their fields. For instance, we might say 
 温度转换程序存在几个问题。较简单的一个是输出不够美观，因为数字没有右对齐。这很容易修复；如果在`printf`语句中的每个`%d`上加上宽度指定，打印出的数字就会在其字段内右对齐。例如，我们可以写成
 
-```javascript
+```c
 printf("%3d %6d\n", fahr, celsius); 
 ```
 
@@ -283,13 +289,22 @@ to print the first number of each line in a field three digits wide, and the sec
 将每行的第一个数字打印在宽度为3的字段中，第二个数字打印在宽度为6的字段中，如下所示：
 
 ```txt
-0 -17
-20 -6
-40 4
-60 15
-80 26
-100 37
-... 
+0       -17
+20      -6
+40      4
+60      15
+80      26
+100     37
+120     48
+140     60
+160     71
+180     82
+200     93
+220     104
+240     115
+260     126
+280     137
+300     148
 ```
 
 The more serious problem is that because we have used integer arithmetic, the Celsius temperatures are not very accurate; for instance, 0 F is actually about -17.8 C, not -17. To get more accurate answers, we should use floating-point arithmetic instead of integer. This requires some changes in the program. Here is the second version: 
@@ -318,6 +333,25 @@ main()
 } 
 ```
 
+```txt
+  0  -17.8
+ 20   -6.7
+ 40    4.4
+ 60   15.6
+ 80   26.7
+100   37.8
+120   48.9
+140   60.0
+160   71.1
+180   82.2
+200   93.3
+220  104.4
+240  115.6
+260  126.7
+280  137.8
+300  148.9
+```
+
 This is much the same as before, except that fahr and celsius are declared to be float and the formula for conversion is written in a more natural way. We were unable to use 5/9 in the previous version because integer division would truncate it to zero. A decimal point in a constant indicates that it is floating point, however, so 5.0/9.0 is not truncated because it is the ratio of two floating-point values. 
 这与之前大体相同，不同之处在于`fahr`和`celsius`被声明为`float`类型，并且转换公式以更自然的方式书写。我们在之前的版本中无法使用`5/9`，因为整数除法会将其截断为零。然而，常量中的小数点表示它是浮点数，因此`5.0/9.0`不会被截断，因为它是两个浮点值的比值。
 
@@ -329,13 +363,20 @@ The detailed rules for when integers are converted to floating point are in Chap
 
 ```c
 fahr = lower;
-and the test
-while (fahr <= upper)
-also work in the natural way - the int is converted to float before the operation is done. 
 ```
 
+and the test
+以及测试
+
+```c
+while (fahr <= upper)
+```
+
+also work in the natural way - the int is converted to float before the operation is done. 
+仍然正常运行，在操作完成前，`-`从`int`换成`float`。
+
 The printf conversion specification %3.0f says that a floating-point number (here fahr) is to be printed at least three characters wide, with no decimal point and no fraction digits. %6.1f describes another number (celsius) that is to be printed at least six characters wide, with 1 digit after the decimal point. The output looks like this: 
-`printf`的转换规范`%3.0f`表示一个浮点数（此处为`fahr`）至少要打印三个字符宽，不带小数点和小数部分。`%6.1f`描述另一个数字（`celsius`），它至少要打印六个字符宽，小数点后带1位数字。输出如下所示：
+`printf`的转换规范`%3.0f`表示一个浮点数（此处为`fahr`）至少要打印三个字符宽，不带小数点和小数部分。`%6.1f`描述另一个数字（`celsius`），它至少要打印**六个字符宽**，**小数点后带1位数字**。输出如下所示：
 
 ```c
 0 -17.8
@@ -347,7 +388,14 @@ The printf conversion specification %3.0f says that a floating-point number (her
 Width and precision may be omitted from a specification: %6f says that the number is to be at least six characters wide; %.2f specifies two characters after the decimal point, but the width is not constrained; and %f merely says to print the number as floating point. 
 宽度和精度可以在规范中省略：`%6f`表示数字至少为六个字符宽；`%.2f`指定小数点后两位，但宽度不受限制；而`%f`仅表示以浮点数形式打印该数字。
 
-<table><tr><td>%d</td><td>print as decimal integer</td></tr><tr><td>%6d</td><td>print as decimal integer, at least 6 characters wide</td></tr><tr><td>%f</td><td>print as floating point</td></tr><tr><td>%6f</td><td>print as floating point, at least 6 characters wide</td></tr><tr><td>%.2f</td><td>print as floating point, 2 characters after decimal point</td></tr><tr><td>%6.2f</td><td>print as floating point, at least 6 wide and 2 after decimal point</td></tr></table>
+| 格式      | 说明                                                                 | 中文翻译                     |
+| ------- | ------------------------------------------------------------------ | ------------------------ |
+| `%d`    | print as decimal integer                                           | 按十进制整数打印                 |
+| `%6d`   | print as decimal integer, at least 6 characters wide               | 按十进制整数打印，宽度至少 6 个字符      |
+| `%f`    | print as floating point                                            | 按浮点数打印                   |
+| `%6f`   | print as floating point, at least 6 characters wide                | 按浮点数打印，宽度至少 6 个字符        |
+| `%.2f`  | print as floating point, 2 characters after decimal point          | 按浮点数打印，小数点后保留 2 位        |
+| `%6.2f` | print as floating point, at least 6 wide and 2 after decimal point | 按浮点数打印，宽度至少 6，小数点后保留 2 位 |
 
 Among others, printf also recognizes `%o` for octal, `%x` for hexadecimal, `%c` for character, `%s` for character string and `%%` for itself. 
 `printf`还识别`%o`用于八进制，`%x`用于十六进制，`%c`用于字符，`%s`用于字符串，以及`%%`用于输出百分号本身。
@@ -421,7 +469,7 @@ A final observation before we leave temperature conversion forever. It's bad pra
 （`#define` 名字 替换列表）
 
 Thereafter, any occurrence of name (not in quotes and not part of another name) will be replaced by the corresponding replacement text. The name has the same form as a variable name: a sequence of letters and digits that begins with a letter. The replacement text can be any sequence of characters; it is not limited to numbers. 
-此后，任何出现的`name`（不在引号内，也不是另一个名称的一部分）都将被相应的替换文本所替换。该名称的形式与变量名相同：以字母开头的字母和数字序列。替换文本可以是任何字符序列；它不仅限于数字。
+此后，任何出现的`name`（不在引号内，也不是另一个名称的一部分）都将被**相应的替换文本所替换**。该名称的形式与变量名相同：以字母开头的字母和数字序列。**替换文本可以是任何字符序列；它不仅限于数字。**
 
 ```c
 #include <stdio.h>
@@ -442,6 +490,16 @@ main()
 
 The quantities LOWER, UPPER and STEP are symbolic constants, not variables, so they do not appear in declarations. Symbolic constant names are conventionally written in upper case so they can ber readily distinguished from lower case variable names. Notice that there is no semicolon at the end of a #define line. 
 `LOWER`、`UPPER`和`STEP`是符号常量，而不是变量，因此它们不会出现在声明中。符号常量名称通常用大写字母书写，以便于与小写变量名区分开来。注意`#define`行的末尾没有分号。
+
+> - **学 K&R 期间**：书里用 `#define` 你就跟着用，这是 1988 年的惯用法，也是很多老代码的风格，必须认识
+> - **写自己的现代 C 代码**：普通数值常量优先 `const`；需要数组大小、case 标签或条件编译时用 `#define`
+> - **一个常见坑**：`#define` 后面千万别加分号——书里特意强调了这一点。加了的话：
+> ```c
+> - #define LOWER 0;    /* 错误！ */
+> - int a = LOWER;         /* 展开成 int a = 0;; 多了个空语句 */
+> - int b = LOWER + 1;  /* 展开成 int b = 0; + 1; 直接编译错误 */
+> ```
+> 因为是文本替换，这个分号会原样带进去，报错信息还会指到莫名其妙的位置。
 
 ## 1.5 Character Input and Output
 
@@ -476,7 +534,7 @@ prints the contents of the integer variable c as a character, usually on the scr
 Given getchar and putchar, you can write a surprising amount of useful code without knowing anything more about input and output. The simplest example is a program that copies its input to its output one character at a time: 
 有了 `getchar` 和 `putchar`，不需要了解更多关于输入输出的知识，就能写出相当多有用的代码。最简单的例子就是一个把输入逐字符复制到输出的程序：
 
-```txt
+```c
 read a character
     while (character is not end-of-file indicator)
     output the character just read
@@ -509,10 +567,16 @@ What appears to be a character on the keyboard or screen is of course, like ever
 在键盘或屏幕上看起来是字符的东西，当然和其他所有内容一样，在内部都是以位模式存储的。`char` 类型专门用于存储这类字符数据，但任何整型都可以使用。我们使用 `int` 有一个微妙但重要的原因。
 
 The problem is distinguishing the end of input from valid data. The solution is that getchar returns a distinctive value when there is no more input, a value that cannot be confused with any real character. This value is called EOF, for"end of file". We must declare c to be a type big enough to hold any value that getchar returns. We can't use char since c must be big enough to hold EOF in addition to any possible char. Therefore we use int. 
-问题在于如何区分输入的结束与有效数据。解决办法是：在没有更多输入时，`getchar` 会返回一个特殊的值，该值不会与任何真实字符相混淆，这个值称为 `EOF`（end of file，文件结束）。我们必须把 `c` 声明为一种足够大的类型，以便能存放 `getchar` 返回的任何值。不能用 `char`，因为 `c` 除了要能容纳任何可能的字符之外，还必须能容纳 `EOF`。因此我们使用 `int`。
+问题在于如何区分输入的结束与有效数据。解决办法是：在没有更多输入时，`getchar` 会返回一个特殊的值，该值不会与任何真实字符相混淆，这个值称为 `EOF`（**end of file，文件结束**）。我们必须把 `c` 声明为一种足够大的类型，以便能存放 `getchar` 返回的任何值。不能用 `char`，因为 `c` 除了要能容纳任何可能的字符之外，还必须能容纳 `EOF`。因此我们使用 `int`。
 
 EOF is an integer defined in <stdio.h>, but the specific numeric value doesn't matter as long as it is not the same as any char value. By using the symbolic constant, we are assured that nothing in the program depends on the specific numeric value. 
 `EOF` 是在 `<stdio.h>` 中定义的一个整数，其具体数值并不重要，只要它与任何 `char` 类型的值都不相同即可。通过使用这个符号常量，我们可以确保程序中没有任何内容依赖于该具体数值。
+
+> **EOF 不是 ASCII 字符，没有对应的 ASCII 码**。
+> ```c
+> #define EOF (-1) /* 典型实现，在 <stdio.h> 中定义 */
+> ```
+
 
 The program for copying would be written more concisely by experienced C programmers. In C, any assignment, such as 
 有经验的C程序员会把复制程序写得更简洁。在C语言中，任何一个赋值语句，例如：
@@ -535,6 +599,8 @@ main()
     putchar(c);
 } 
 ```
+
+> **任何赋值语句都是表达式**！`c = getchar()` 这个表达式的值，就是赋给 `c` 的那个值。这个值直接和 `EOF` 比较；同时 `c` 也存下了这个值，供循环体内使用。输入control+d就可以了。
 
 The while gets a character, assigns it to c, and then tests whether the character was the endof-file signal. If it was not, the body of the while is executed, printing the character. The while then repeats. When the end of the input is finally reached, the while terminates and so does main. 
 `while` 循环读取一个字符，把它赋给 `c`，然后测试这个字符是否为文件结束信号。如果不是，就执行 `while` 的循环体，打印该字符，接着 `while` 循环重复执行。当最终到达输入末尾时，`while` 循环终止，`main` 也随之结束。
@@ -648,7 +714,7 @@ main()
 The body of the while now consists of an if, which in turn controls the increment ++nl. The if statement tests the parenthesized condition, and if the condition is true, executes the statement (or group of statements in braces) that follows. We have again indented to show what is controlled by what. 
 现在 `while` 的循环体由一条 `if` 语句组成，这条 `if` 又控制着增量语句 `++nl`。`if` 语句测试圆括号中的条件，如果条件为真，就执行其后的语句（或花括号括起来的一组语句）。我们再次使用缩进来表明各部分之间的控制关系。
 
-The double equals sign == is the C notation for"is equal to" (like Pascal's single = or Fortran's .EQ.). This symbol is used to distinguish the equality test from the single = that C uses for assignment. A word of caution: newcomers to C occasionally write = when they mean ==. As we will see in Chapter 2, the result is usually a legal expression, so you will get no warning. 
+The double equals sign `==` is the C notation for"is equal to" (like Pascal's single = or Fortran's .EQ.). This symbol is used to distinguish the equality test from the single = that C uses for assignment. A word of caution: newcomers to C occasionally write `=` when they mean `==`. As we will see in Chapter 2, the result is usually a legal expression, so you will get no warning. 
 双等号 `==` 是C语言中表示“等于”的记号（类似于Pascal的单个 `=` 或Fortran的 `.EQ.`）。这个符号用于区分相等测试与C语言中用于赋值的单个 `=`。需要提醒的是：C语言新手偶尔会把 `==` 误写成 `=`。正如第2章将要讲到的，这样得到的结果通常仍是一个合法的表达式，因此你不会收到任何警告。
 
 A character written between single quotes represents an integer value equal to the numerical value of the character in the machine's character set. This is called a character constant, although it is just another way to write a small integer. So, for example, 'A' is a character constant; in the ASCII character set its value is 65, the internal representation of the character A. Of course, 'A' is to be preferred over 65: its meaning is obvious, and it is independent of a particular character set. 
@@ -674,8 +740,8 @@ The fourth in our series of useful programs counts lines, words, and characters,
 ```c
 #include <stdio.h>
 
-#define IN 1 /* inside a word */
-#define OUT 0 /* outside a word */
+#define IN  1   /* inside a word */
+#define OUT 0   /* outside a word */
 
 /* count lines, words, and characters in input */
 main()
@@ -685,18 +751,19 @@ main()
     state = OUT;
     nl = nw = nc = 0;
     while ((c = getchar()) != EOF) {
-    ++nc;
-    if (c == '\n')
-    ++nl;
-    if (c == ' ' || c == '\n' || c = '\t')
-    state = OUT;
-    else if (state == OUT) {
-    state = IN;
-    ++nw;
-    }
+        ++nc;
+        if (c == '\n')
+            ++nl;
+        if (c == ' ' || c == '\n' || c == '\t')
+            state = OUT;
+        else if (state == OUT) {
+            state = IN;
+            ++nw;
+        }
     }
     printf("%d %d %d\n", nl, nw, nc);
-} 
+}
+
 ```
 
 Every time the program encounters the first character of a word, it counts one more word. The variable state records whether the program is currently in a word or not; initially it is"not in a word", which is assigned the value OUT. We prefer the symbolic constants IN and OUT to the literal values 1 and 0 because they make the program more readable. In a program as tiny as this, it makes little difference, but in larger programs, the increase in clarity is well worth the modest extra effort to write it this way from the beginning. You'll also find that it's easier to make extensive changes in programs where magic numbers appear only as symbolic constants. 
@@ -738,6 +805,8 @@ else
 
 One and only one of the two statements associated with an if-else is performed. If the expression is true, statement<sub>1</sub> is executed; if not, statement<sub>2</sub> is executed. Each statement can be a single statement or several in braces. In the word count program, the one after the else is an if that controls two statements in braces. 
 与一个 `if-else` 相关联的两条语句中有且仅有一条会被执行：表达式为真时执行 `statement1`，否则执行 `statement2`。每条语句既可以是单条语句，也可以是花括号括起来的一组语句。在单词计数程序中，`else` 后面是一条 `if`，它控制着花括号中的两条语句。
+
+> 为啥他不直接统计空格+回车的数量，还要弄inside和outside：**多个连续空白对应一个词**，直接数空白会数错。
 
 Exercise 1-11. How would you test the word count program? What kinds of input are most likely to uncover bugs if there are any? 
 练习1-11. 你会怎样测试这个单词计数程序？如果有错误，什么样的输入最有可能发现这些错误？
@@ -900,7 +969,7 @@ int power(int base, int n)
 
     p = 1;
     for (i = 1; i <= n; ++i)
-    p = p * base;
+      p = p * base;
     return p;
 }
 ```
@@ -940,7 +1009,9 @@ declares the parameter types and names, and the type of the result that the func
 声明了参数的类型与名字，以及函数返回结果的类型。`power` 给参数起的名字是 `power` 的局部变量，对其他函数不可见：其他例程可以使用相同的名字而不会冲突。变量 `i` 和 `p` 也是如此：`power` 中的 `i` 与 `main` 中的 `i` 毫不相干。
 
 We will generally use parameter for a variable named in the parenthesized list in a function. The terms formal argument and actual argument are sometimes used for the same distinction. 
-我们一般把函数括号列表中命名的变量称为参数（parameter）。有时也用形式参数（formal argument）与实际参数（actual argument）这两个术语来表示同样的区别。
+我们一般把函数括号列表中命名的变量称为**参数（parameter）**。有时也用**形式参数（formal argument）** 与**实际参数（actual argument）** 这两个术语来表示同样的区别。
+
+> K&R 搬出 formal argument / actual argument 这种术语，是因为**写教材的人需要精确命名来讨论边界情况**，但对初学者来说它就是把“自己起名字”包装得玄乎了。那这套区分到底啥时候才“有用”？当两边用的是同一个名字时，如果没有“形参/实参”这个概念，你就只能每次啰嗦地解释“括号里那个 n 和外面那个 n 不是同一个 n”。有了术语，一句话：“形参 n 屏蔽了外面的 n”。
 
 The value that power computes is returned to main by the return: statement. Any expression may follow return: 
 `power` 计算出的值通过 `return` 语句返回给 `main`。`return` 后面可以跟任何表达式：
@@ -963,7 +1034,7 @@ int power(int base, int n);
 ```
 
 just before main says that power is a function that expects two int arguments and returns an int. This declaration, which is called a function prototype, has to agree with the definition and uses of power. It is an error if the definition of a function or any uses of it do not agree with its prototype. 
-它出现在 `main` 之前，说明 `power` 是一个函数，它期望两个 `int` 参数并返回一个 `int`。这个声明称为函数原型（function prototype），必须与 `power` 的定义和用法一致。如果函数的定义或任何用法与原型不一致，就是错误。
+它出现在 `main` 之前，说明 `power` 是一个函数，它期望两个 `int` 参数并返回一个 `int`。这个声明称为**函数原型（function prototype）**，必须与 `power` 的定义和用法一致。如果函数的定义或任何用法与原型不一致，就是错误。
 
 parameter names need not agree. Indeed, parameter names are optional in a function prototype, so for the prototype we could have written 
 但参数名不必与定义一致。实际上，函数原型中的参数名是可选的，因此原型也可以写成：
@@ -1008,13 +1079,17 @@ No parameter list was permitted, so the compiler could not readily check that po
 The new syntax of function prototypes makes it much easier for a compiler to detect errors in the number of arguments or their types. The old style of declaration and definition still works in ANSI C, at least for a transition period, but we strongly recommend that you use the new form when you have a compiler that supports it. 
 函数原型的新语法使编译器更容易检测出参数个数或类型方面的错误。旧的声明与定义风格在ANSI C中仍然有效（至少在过渡期内如此），但如果你使用的编译器支持新形式，我们强烈建议你使用新形式。
 
+> **Java/Python 不是没有声明，而是编译器/解释器替你把这一步干了**。C 要你自己写，根本原因是它的历史包袱和工作方式。核心原因：C 编译器是“单遍扫描”的！1970 年代 K&R 写 C 时，机器内存以 KB 计，编译器设计成**只从上往下读一遍文件**（single pass），读完就出目标码，绝不回头。这就带来一个死规矩：**编译器编译到某一行时，只认识它已经“见过”的东西**。不过，C23 标准（2024 年）正式废除了“无原型函数声明”，加上 clang/gcc 的现代化改造，**你只要把函数定义写在调用之前，就完全不用手写原型**。你现在手写原型，本质上是在体验 1989 年 ANSI C 的世界观。
+
 Exercise 1.15. Rewrite the temperature conversion program of Section 1.2 to use a function for conversion. 
 练习1.15. 重写1.2节中的温度转换程序，把转换部分改用函数实现。
 
 ## 1.8 Arguments - Call by Value
 
 One aspect of C functions may be unfamiliar to programmers who are used to some other languages, particulary Fortran. In C, all function arguments are passed"by value." This means that the called function is given the values of its arguments in temporary variables rather than the originals. This leads to some different properties than are seen with"call by reference" languages like Fortran or with var parameters in Pascal, in which the called routine has access to the original argument, not a local copy. 
-对于习惯了其他某些语言（尤其是Fortran）的程序员来说，C函数的一个方面可能显得陌生：在C语言中，所有函数参数都是“按值传递”的。这就是说，被调用函数得到的是参数值在临时变量中的副本，而不是原始变量本身。这与Fortran等“按引用调用”语言或Pascal中的 `var` 参数所表现出的性质不同，后者中被调用的例程访问的是原始参数，而不是本地副本。
+对于习惯了其他某些语言（尤其是Fortran）的程序员来说，C函数的一个方面可能显得陌生：在C语言中，所有函数参数都是 **“按值传递”** 的。这就是说，**被调用函数得到的是参数值在临时变量中的副本，而不是原始变量本身**。这与Fortran等“按引用调用”语言或Pascal中的 `var` 参数所表现出的性质不同，后者中被调用的例程访问的是原始参数，而不是本地副本。
+
+> 那C 的结构体如何表现？复制整个东西！这是很多人意料之外的——**C 的结构体按值传递时，是真的把整个结构体逐字节复制一份**。C 的指针是"按值传递”的补丁，如果需要引用传递，但是C只能按值传递，错译引出了传地址的值来进行等价。大部分人学指针痛苦，就是因为教材直接从 `int *p` 开始，跳过了这层对"按值传递”的思考。
 
 Call by value is an asset, however, not a liability. It usually leads to more compact programs with fewer extraneous variables, because parameters can be treated as conveniently initialized local variables in the called routine. For example, here is a version of power that makes use of this property. 
 不过，按值调用是优点而非缺点。它通常使程序更紧凑、少了多余的变量，因为参数可以被当作被调用例程中已方便初始化好的局部变量来对待。例如，下面这个版本的 `power` 就利用了这一特性。
@@ -1045,7 +1120,7 @@ The story is different for arrays. When the name of an array is used as an argum
 The most common type of array in C is the array of characters. To illustrate the use of character arrays and functions to manipulate them, let's write a program that reads a set of text lines and prints the longest. The outline is simple enough: 
 C语言中最常见的数组类型是字符数组。为了说明字符数组及操作它们的函数的用法，我们来写一个程序：读入一组文本行，并打印其中最长的一行。其轮廓非常简单：
 
-```txt
+```c
 while (there's another line)
     if (it's longer than the previous longest)
     (save it)
@@ -1075,19 +1150,19 @@ void copy(char to[], char from[]);
 /* print the longest input line */
 main()
 {
-    int len;    /* current line length */
-    int max;    /* maximum length seen so far */
+    int len;               /* current line length */
+    int max;               /* maximum length seen so far */
     char line[MAXLINE];    /* current input line */
     char longest[MAXLINE]; /* longest line saved here */
 
     max = 0;
     while ((len = getline(line, MAXLINE)) > 0)
-    if (len > max) {
-    max = len;
-    copy(longest, line);
-    }
+        if (len > max) {
+            max = len;
+            copy(longest, line);
+        }
     if (max > 0)    /* there was a line */
-    printf("%s", longest);
+        printf("%s", longest);
     return 0;
 }
 
@@ -1096,11 +1171,11 @@ int getline(char s[], int lim)
 {
     int c, i;
 
-    for (i=0; i < lim-1 && (c=getchar())!=EOF && c!='\n'; ++i)
-    s[i] = c;
+    for (i = 0; i < lim - 1 && (c = getchar()) != EOF && c != '\n'; ++i)
+        s[i] = c;
     if (c == '\n') {
-    s[i] = c;
-    ++i;
+        s[i] = c;
+        ++i;
     }
     s[i] = '\0';
     return i;
@@ -1113,8 +1188,9 @@ void copy(char to[], char from[])
 
     i = 0;
     while ((to[i] = from[i]) != '\0')
-    ++i;
-} 
+        ++i;
+}
+
 ```
 
 The functions getline and copy are declared at the beginning of the program, which we assume is contained in one file. 
@@ -1154,6 +1230,15 @@ It is worth mentioning in passing that even a program as small as this one prese
 There is no way for a user of getline to know in advance how long an input line might be, so getline checks for overflow. On the other hand, the user of copy already knows (or can find out) how big the strings are, so we have chosen not to add error checking to it. 
 `getline` 的使用者无法预先知道输入行可能有多长，因此 `getline` 会检查溢出。另一方面，`copy` 的使用者已经知道（或者能够查明）字符串的大小，所以我们没有为它增加错误检查。
 
+> redis的SDS结构就是对`\0`的叛逃，它用了一个结构体来表示字符串，len来代表长度，如果len范围内有`\0`，那么这个`\0`会认为是普通的字符串，而不是像传统的C语言函数认为字符串就结束了。
+>```c
+>struct sdshdr {
+ >   int len;      /* 已使用的长度 —— 自己记账 */
+ >   int free;     /* 未使用的空间 */
+>    char buf[];   /* 真正的数据，末尾仍然放一个 '\0' */
+>};
+>```
+
 Exercise 1-16. Revise the main routine of the longest-line program so it will correctly print the length of arbitrary long input lines, and as much as possible of the text. 
 练习1-16. 修改最长行程序的主例程，使其能正确打印任意长的输入行的长度，并尽可能多地打印该行的文本。
 
@@ -1169,16 +1254,24 @@ Exercise 1-19. Write a function reverse(s) that reverses the character string s.
 ## 1.10 External Variables and Scope
 
 The variables in main, such as line, longest, etc., are private or local to main. Because they are declared within main, no other function can have direct access to them. The same is true of the variables in other functions; for example, the variable i in getline is unrelated to the i in copy. Each local variable in a function comes into existence only when the function is called, and disappears when the function is exited. This is why such variables are usually known as automatic variables, following terminology in other languages. We will use the term automatic henceforth to refer to these local variables. (Chapter 4 discusses the static storage class, in which local variables do retain their values between calls.) 
-`main` 中的变量（如 `line`、`longest` 等）是 `main` 私有的，即局部的。因为它们是在 `main` 内声明的，其他函数无法直接访问它们。其他函数中的变量也是如此；例如，`getline` 中的变量 `i` 与 `copy` 中的 `i` 互不相干。函数中的每个局部变量只在函数被调用时产生，在函数退出时消失。因此这类变量通常被称为自动变量，这沿用了其他语言的术语。今后我们将用“自动变量”来指代这些局部变量。（第4章讨论 `static` 存储类，其中的局部变量在多次调用之间保留其值。）
+`main` 中的变量（如 `line`、`longest` 等）是 `main` 私有的，即局部的。因为它们是在 `main` 内声明的，其他函数无法直接访问它们。其他函数中的变量也是如此；例如，`getline` 中的变量 `i` 与 `copy` 中的 `i` 互不相干。**函数中的每个局部变量只在函数被调用时产生，在函数退出时消失。因此这类变量通常被称为自动变量**，这沿用了其他语言的术语。今后我们将用“自动变量”来指代这些局部变量。（第4章讨论 `static` 存储类，其中的局部变量在多次调用之间保留其值。）
 
 Because automatic variables come and go with function invocation, they do not retain their values from one call to the next, and must be explicitly set upon each entry. If they are not set, they will contain garbage. 
-由于自动变量随函数调用而来去，它们在两次调用之间不保留值，必须在每次进入函数时显式设置。如果不设置，其中将是垃圾值。
+由于自动变量随函数调用而来去，它们在两次调用之间不保留值，**必须在每次进入函数时显式设置**。如果不设置，其中将是垃圾值。
 
 As an alternative to automatic variables, it is possible to define variables that are external to all functions, that is, variables that can be accessed by name by any function. (This mechanism is rather like Fortran COMMON or Pascal variables declared in the outermost block.) Because external variables are globally accessible, they can be used instead of argument lists to communicate data between functions. Furthermore, because external variables remain in existence permanently, rather than appearing and disappearing as functions are called and exited, they retain their values even after the functions that set them have returned. 
-作为自动变量的替代，可以定义对一切函数都是外部的变量，即任何函数都可以按名字访问的变量。（这一机制很像Fortran的COMMON或Pascal在最外层块中声明的变量。）由于外部变量是全局可访问的，它们可以代替参数列表在函数之间传递数据。此外，外部变量是永久存在的，不会随函数的调用与退出而出现又消失，即使设置它们的函数已经返回，它们的值依然保持。
+作为自动变量的替代，可以定义**对一切函数都是外部的变量，即任何函数都可以按名字访问的变量**。（这一机制很像Fortran的COMMON或Pascal在最外层块中声明的变量。）由于外部变量是全局可访问的，它们可以代替参数列表在函数之间传递数据。此外，**外部变量是永久存在的**，不会随函数的调用与退出而出现又消失，即使设置它们的函数已经返回，它们的值依然保持。
 
 An external variable must be defined, exactly once, outside of any function; this sets aside storage for it. The variable must also be declared in each function that wants to access it; this states the type of the variable. The declaration may be an explicit extern statement or may be implicit from context. To make the discussion concrete, let us rewrite the longest-line program with line, longest, and max as external variables. This requires changing the calls, declarations, and bodies of all three functions. 
 外部变量必须在所有函数之外定义一次且仅一次，这会为它分配存储空间。想要访问它的每个函数中还必须声明该变量，以说明其类型。声明可以是显式的 `extern` 语句，也可以由上下文隐含。为了把讨论落到实处，我们把最长行程序改写为以 `line`、`longest` 和 `max` 作为外部变量的版本。这需要修改所有三个函数的调用、声明和函数体。
+
+> * 栈（stack）： 自动变量。函数调用时压入，退出时弹出 → "随调用生死" 
+> * **静态区（data segment）**：**外部变量**。程序启动时就在，程序结束才消失 → "永久存在" 的真正住址 → 编译期就定好了位置和大小，连地址都是编译时算好的 
+> * **堆（heap）**： **malloc/free 的地盘**。手动申请、手动释放 → 生命周期完全由你控制，和上面两种都不同
+> * C: 三块地全暴露，你亲手管理（malloc/free、栈大小、全局生命周期）
+> * Rust: 三块地都在，但编译器替你管边界（Box→堆，Drop→自动释放，static→类型系统约束）
+> * Java: 堆吞掉大半，GC 全管，static 被 JVM 特殊对待
+> * Python: 堆吞掉一切对象，栈上只剩"名字"，GC 全管
 
 ```c
 #include <stdio.h>
@@ -1208,9 +1301,7 @@ main()
     printf("%s", longest);
     return 0;
 } 
-```
 
-```c
 /* getline: specialized version */
 int getline(void)
 {
@@ -1241,17 +1332,25 @@ void copy(void)
 The external variables in main, getline and copy are defined by the first lines of the example above, which state their type and cause storage to be allocated for them. Syntactically, external definitions are just like definitions of local variables, but since they occur outside of functions, the variables are external. Before a function can use an external variable, the name of the variable must be made known to the function; the declaration is the same as before except for the added keyword extern. 
 上面示例开头的那几行定义了 `main`、`getline` 和 `copy` 中的外部变量，说明了它们的类型并为其分配存储空间。从语法上说，外部定义与局部变量的定义一样，只是由于它们出现在函数之外，变量才是外部的。函数在使用外部变量之前，必须让该变量的名字对这个函数是已知的；声明与之前相同，只是增加了一个关键字 `extern`。
 
+> ```c
+> /* 在某个 .c 文件里 —— 定义（definition）：真正圈地 */
+> char line[MAXLINE];      /* 编译器在这里分配 1000 字节，只此一份 */
+> 
+> /* 在别的函数/文件里 —— 声明（declaration）：报个名字，指向外面那块地 */
+> extern char line[];      /* "别给我分内存！line 在别处已有了，我只借用名字" */
+> ```
+
 In certain circumstances, the extern declaration can be omitted. If the definition of the external variable occurs in the source file before its use in a particular function, then there is no need for an extern declaration in the function. The extern declarations in main, getline and copy are thus redundant. In fact, common practice is to place definitions of all external variables at the beginning of the source file, and then omit all extern declarations. 
 在某些情况下，`extern` 声明可以省略。如果外部变量的定义出现在源文件中该变量被某个函数使用之前，那么该函数中就不需要 `extern` 声明。因此 `main`、`getline` 和 `copy` 中的 `extern` 声明是多余的。实际上，常见的做法是把所有外部变量的定义放在源文件的开头，然后省略所有 `extern` 声明。
 
 If the program is in several source files, and a variable is defined in file1 and used in file2 and file3, then extern declarations are needed in file2 and file3 to connect the occurrences of the variable. The usual practice is to collect extern declarations of variables and functions in a separate file, historically called a header, that is included by #include at the front of each source file. The suffix .h is conventional for header names. The functions of the standard library, for example, are declared in headers like <stdio.h>. This topic is discussed at length in Chapter 4, and the library itself in Chapter 7 and Appendix B. 
-如果程序分布在多个源文件中，而某个变量在 file1 中定义、在 file2 和 file3 中使用，那么 file2 和 file3 中就需要 `extern` 声明，把该变量的各处出现连接起来。通常的做法是把变量和函数的 `extern` 声明集中到一个单独的文件中，历史上称为头文件（header），在每个源文件的开头用 `#include` 包含进来。头文件名的后缀约定为 `.h`。例如，标准库的函数就声明在 `<stdio.h>` 这类头文件中。这一话题将在第4章详细讨论，标准库本身在第7章和附录B中讨论。
+如果程序分布在**多个源文件**中，而**某个变量在 file1 中定义、在 file2 和 file3 中使用，那么 file2 和 file3 中就需要 `extern` 声明**，把该变量的各处出现连接起来。通常的做法是把变量和函数的 `extern` 声明集中到一个单独的文件中，历史上称为**头文件（header）**，在每个源文件的开头用 `#include` 包含进来。头文件名的后缀约定为 `.h`。例如，标准库的函数就声明在 `<stdio.h>` 这类头文件中。这一话题将在第4章详细讨论，标准库本身在第7章和附录B中讨论。
 
 Since the specialized versions of getline and copy have no arguments, logic would suggest that their prototypes at the beginning of the file should be getline() and copy(). But for compatibility with older C programs the standard takes an empty list as an old-style declaration, and turns off all argument list checking; the word void must be used for an explicitly empty list. We will discuss this further in Chapter 4. 
 由于特殊版本的 `getline` 和 `copy` 没有参数，从逻辑上讲，文件开头的原型似乎应该是 `getline()` 和 `copy()`。但为了与较早的C程序兼容，标准把空列表当作旧式声明，并关闭所有参数列表检查；要表示显式的空参数列表，必须使用 `void` 一词。第4章将进一步讨论这个问题。
 
 You should note that we are using the words definition and declaration carefully when we refer to external variables in this section."Definition" refers to the place where the variable is created or assigned storage;"declaration" refers to places where the nature of the variable is stated but no storage is allocated. 
-你应该注意到，本节在谈论外部变量时，我们仔细区分了“定义”与“声明”这两个词。“定义”指的是变量被创建或被分配存储的地方；“声明”指的是说明变量性质但未分配存储的地方。
+你应该注意到，本节在谈论外部变量时，我们仔细区分了“定义”与“声明”这两个词。**“定义”指的是变量被创建或被分配存储的地方**；**“声明”指的是说明变量性质但未分配存储的地方**。
 
 By the way, there is a tendency to make everything in sight an extern variable because it appears to simplify communications - argument lists are short and variables are always there when you want them. But external variables are always there even when you don't want them. Relying too heavily on external variables is fraught with peril since it leads to programs whose data connections are not all obvious - variables can be changed in unexpected and even inadvertent ways, and the program is hard to modify. The second version of the longest-line program is inferior to the first, partly for these reasons, and partly because it destroys the generality of two useful functions by writing into them the names of the variables they manipulate. 
 顺便说一下，有一种把所有变量都做成外部变量的倾向，因为它似乎能简化通信——参数列表变短了，变量随叫随到。但外部变量即使在你不需要的时候也一直在那里。过分依赖外部变量充满风险：它会导致程序的数据联系不那么一目了然——变量可能被意想不到地甚至无意中改变，程序也难以修改。最长行程序的第二个版本不如第一个版本，部分原因就在于此，另一部分原因是它把所操作的变量名写死在函数里，破坏了两个有用函数的通用性。

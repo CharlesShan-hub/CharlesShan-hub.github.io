@@ -31,7 +31,7 @@ comment:
 
 - [assert.h](library/asset.md)
 - [complex.h](library/complex.md)
-- [ctypes.h](library/ctypes.md)
+- [ctypes.h](library/ctype.md)
 - [inttypes.h](library/inttypes.md)
 - [iso646.h](library/iso646.md)
 - [limits.h](library/limit.md)
