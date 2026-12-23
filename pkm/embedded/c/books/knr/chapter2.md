@@ -2,7 +2,7 @@
 title: K&R C Chapter 2
 tags:
   - book
-date: 2026-12-09
+date: 2026-12-14
 comment:
 ---
 
@@ -437,19 +437,11 @@ They all have the same precedence. Just below them in precedence are the equalit
 != 
 ```
 
-They all have the same precedence. Just below them in precedence are the equality operators: 
-它们具有相同的优先级。比它们低一级的是相等运算符（equality operators）：
-
-```c
-== 
-= 
-```
-
 Relational operators have lower precedence than arithmetic operators, so an expression like i < lim-1 is taken as i < (lim-1), as would be expected. 
 关系运算符的优先级低于算术运算符，因此像 `i < lim-1` 这样的表达式被理解为 `i < (lim-1)`，正如所期望的那样。
 
 More interesting are the logical operators && and ||. Expressions connected by && or || are evaluated left to right, and evaluation stops as soon as the truth or falsehood of the result is known. Most C programs rely on these properties. For example, here is a loop from the input function getline that we wrote in Chapter 1: 
-更有趣的是逻辑运算符 `&&` 和 `||`。由 `&&` 或 `||` 连接的表达式从左到右求值，一旦结果的真假已确定，求值就会停止。大多数 C 程序都依赖这些性质。例如，下面这个循环来自第 1 章中我们编写的输入函数 getline：
+更有趣的是逻辑运算符 `&&` 和 `||`。由 `&&` 或 `||` 连接的表达式从左到右求值，一旦结果的真假已确定，求值就会停止。大多数 C 程序都依赖这些性质。例如，下面这个循环来自第 1 章中我们编写的输入函数 `getline`：
 
 ```c
 for (i=0; i < lim-1 && (c=getchar()) != '\n' && c != EOF; ++i)
@@ -457,13 +449,13 @@ for (i=0; i < lim-1 && (c=getchar()) != '\n' && c != EOF; ++i)
 ```
 
 Before reading a new character it is necessary to check that there is room to store it in the array s, so the test i < lim-1 must be made first. Moreover, if this test fails, we must not go on and read another character. 
-在读取一个新字符之前，必须先检查数组 s 中是否有空间存放它，所以必须先进行 `i < lim-1` 这个测试。而且，如果这个测试失败，我们就不能继续去读另一个字符。
+在读取一个新字符之前，必须先检查数组 `s` 中是否有空间存放它，所以必须先进行 `i < lim-1` 这个测试。而且，如果这个测试失败，我们就不能继续去读另一个字符。
 
 Similarly, it would be unfortunate if c were tested against EOF before getchar is called; therefore the call and assignment must occur before the character in c is tested. 
 类似地，如果在调用 `getchar` 之前就用 `EOF` 去测试 `c`，那将是不幸的；因此调用和赋值必须发生在测试 `c` 中的字符之前。
 
 The precedence of && is higher than that of ||, and both are lower than relational and equality operators, so expressions like 
-`&&` 的优先级高于 `||`，而这两者又都低于关系运算符和相等运算符，因此像下面这样的表达式
+**`&&` 的优先级高于 `||`**，而这两者又都低于关系运算符和相等运算符，因此像下面这样的表达式
 
 ```c
 i < lim-1 && (c=getchar()) != '\n' && c != EOF 
@@ -564,7 +556,7 @@ There is one subtle point about the conversion of characters to integers. The la
 关于字符到整数的转换有一个微妙之处。语言没有说明 char 类型的变量是带符号的还是无符号的量。当把一个 char 转换为 int 时，会不会产生负整数？答案因机器而异，反映了不同体系结构的差异。在某些机器上，最左位为 1 的 char 会被转换成负整数（"符号扩展"）。在另一些机器上，`char` 通过在左端加零提升为 `int`，因此总是正的。
 
 The definition of C guarantees that any character in the machine's standard printing character set will never be negative, so these characters will always be positive quantities in expressions. But arbitrary bit patterns stored in character variables may appear to be negative on some machines, yet positive on others. For portability, specify signed or unsigned if noncharacter data is to be stored in char variables. 
-C 的定义保证机器的标准打印字符集中的任何字符永远不会是负的，所以这些字符在表达式中总是正的量。但存放在字符变量中的任意位模式在某些机器上可能表现为负，而在另一些机器上则为正。为了可移植性，如果要在 char 变量中存放非字符数据，就指定 signed 或 unsigned。
+C 的定义保证机器的标准打印字符集中的任何字符永远不会是负的，所以这些字符在表达式中总是正的量。但存放在字符变量中的任意位模式在某些机器上可能表现为负，而在另一些机器上则为正。为了可移植性，如果要在 char 变量中存放非字符数据，就指定 `signed` 或 `unsigned`。
 
 Relational expressions like i > j and logical expressions connected by && and || are defined to have value 1 if true, and 0 if false. Thus the assignment 
 像 `i > j` 这样的关系表达式以及由 `&&` 和 `||` 连接的逻辑表达式被定义为：为真时值为 1，为假时值为 0。因此赋值
@@ -600,47 +592,41 @@ Conversion rules are more complicated when unsigned operands are involved. The p
 当涉及 `unsigned` 操作数时，转换规则更为复杂。问题在于带符号值与无符号值之间的比较取决于机器，因为它们依赖于各种整型类型的尺寸。例如，假设 `int` 是 16 位而 `long` 是 32 位，那么 `-1L < 1U`，因为 `1U`（它是 `unsigned int`）被提升为带符号的 `long`。但 `-1L > 1UL`，因为 `-1L` 被提升为 `unsigned long`，从而看起来是一个很大的正数。
 
 > **这是 C 语言最容易写出 bug 的地方之一。**
-
-
----
-
-📖 逐句解读书中的例子
-书里假设了一个老机器场景：`int` 是 16 位，`long` 是 32 位。然后对比两个表达式：
-
-例 1：`-1L < 1U` → 结果是 **真** ✅
-```
--1L  是 long（32位有符号）
-1U   是 unsigned int（16位无符号）
-```
-比较时，类型要“对齐”。这里 `unsigned int`（16位）比较小，完全可以安全装进 `long`（32位）里，而且 `long` 能表示所有 `unsigned int` 的值——所以 `1U` 被**提升为 `long`（有符号）**：
-```
--1L  →  long: -1
-1U   →  long: 1
-比较：-1 < 1  ✅ 符合直觉
-```
-
-例 2：`-1L > 1UL` → 结果也是**真** 😱
-```
--1L   是 long（32位有符号）
-1UL   是 unsigned long（32位无符号）
-```
-这次两边都是 32 位，但一边有符号一边无符号。C 的规则是：**无符号优先**，把 `-1L` 转成 `unsigned long`：
-```
--1 的二进制是：11111111 11111111 11111111 11111111（32个1）
-按无符号解读：4294967295（约 43 亿！）
-比较：4294967295 > 1  ✅ 所以 -1L > 1UL 为真！
-```
-**明明是 -1，却比 1 大**——反直觉吧？
-
-🔍 为什么 -1 会变成巨大正数？
-这是二进制补码的把戏。`-1` 在内存中是全 1：
-```
-有符号视角（补码）：-1
-无符号视角：        4294967295
-```
-同一块内存，解读方式不同，值完全不同。转换时不改变比特位，只改变**解读方式**。
-
----
+> 📖 逐句解读书中的例子
+> 书里假设了一个老机器场景：`int` 是 16 位，`long` 是 32 位。然后对比两个表达式：
+> 
+> 例 1：`-1L < 1U` → 结果是 **真** ✅
+> ```
+> -1L  是 long（32位有符号）
+> 1U   是 unsigned int（16位无符号）
+> ```
+> 比较时，类型要“对齐”。这里 `unsigned int`（16位）比较小，完全可以安全装进 `long`（32位）里，而且 `long` 能表示所有 `unsigned int` 的值——所以 `1U` 被**提升为 `long`（有符号）**：
+> ```
+> -1L  →  long: -1
+> 1U   →  long: 1
+> 比较：-1 < 1  ✅ 符合直觉
+> ```
+> 
+> 例 2：`-1L > 1UL` → 结果也是**真** 😱
+> ```
+> -1L   是 long（32位有符号）
+> 1UL   是 unsigned long（32位无符号）
+> ```
+> 这次两边都是 32 位，但一边有符号一边无符号。C 的规则是：**无符号优先**，把 `-1L` 转成 `unsigned long`：
+> ```
+> -1 的二进制是：11111111 11111111 11111111 11111111（32个1）
+> 按无符号解读：4294967295（约 43 亿！）
+> 比较：4294967295 > 1  ✅ 所以 -1L > 1UL 为真！
+> ```
+> **明明是 -1，却比 1 大**——反直觉吧？
+> 
+> 🔍 为什么 -1 会变成巨大正数？
+> 这是二进制补码的把戏。`-1` 在内存中是全 1：
+> ```
+> 有符号视角（补码）：-1
+> 无符号视角：        4294967295
+> ```
+> 同一块内存，解读方式不同，值完全不同。转换时不改变比特位，只改变**解读方式**。
 
 Conversions take place across assignments; the value of the right side is converted to the type of the left, which is the type of the result. 
 转换也发生在赋值中；右边的值被转换为左边的类型，也就是结果的类型。
@@ -660,19 +646,15 @@ c = i;
 ```
 
 the value of c is unchanged. This is true whether or not sign extension is involved. Reversing the order of assignments might lose information, however. 
-
 c 的值不变。无论是否涉及符号扩展，这都是成立的。然而，颠倒赋值的顺序可能会丢失信息。
 
 If x is float and i is int, then x = i and i = x both cause conversions; float to int causes truncation of any fractional part. When a double is converted to float, whether the value is rounded or truncated is implementation dependent. 
-
-如果 x 是 float 而 i 是 int，那么 x = i 和 i = x 都会引起转换；float 转换为 int 会截去小数部分。当 double 转换为 float 时，值是舍入还是截断取决于实现。
+如果 `x` 是 `float` 而 `i` 是 `int`，那么 `x = i` 和 `i = x` 都会引起转换；`float` 转换为 `int` 会截去小数部分。当 `double` 转换为 `float` 时，值是舍入还是截断**取决于实现**。
 
 Since an argument of a function call is an expression, type conversion also takes place when arguments are passed to functions. In the absence of a function prototype, char and short become int, and float becomes double. This is why we have declared function arguments to be int and double even when the function is called with char and float. 
-
-由于函数调用的实参是一个表达式，所以参数传递给函数时也会发生类型转换。在没有函数原型的情况下，char 和 short 变成 int，float 变成 double。这就是为什么即使函数以 char 和 float 实参调用，我们仍把函数参数声明为 int 和 double。
+由于函数调用的实参是一个表达式，所以**参数传递给函数时也会发生类型转换**。在没有函数原型的情况下，`char` 和 `short` 变成 `int`，`float` 变成 `double`。这就是为什么即使函数以 `char` 和 `float` 实参调用，我们仍把函数参数声明为 `int` 和 `double`。
 
 Finally, explicit type conversions can be forced ("coerced") in any expression, with a unary operator called a cast. In the construction 
-
 最后，可以在任何表达式中用称为强制类型转换（cast）的一元运算符显式地进行类型转换（"强制"）。在如下构造中
 
 ```c
@@ -680,27 +662,23 @@ Finally, explicit type conversions can be forced ("coerced") in any expression, 
 ```
 
 the expression is converted to the named type by the conversion rules above. The precise meaning of a cast is as if the expression were assigned to a variable of the specified type, which is then used in place of the whole construction. For example, the library routine sqrt expects a double argument, and will produce nonsense if inadvertently handled something else. (sqrt is declared in <math.h>.) So if n is an integer, we can use 
-
-按照上述转换规则，该表达式被转换为指定的类型。强制类型转换的精确含义是：如同把表达式赋给一个指定类型的变量，然后用这个变量代替整个构造。例如，库例程 sqrt 期望一个 double 参数，如果不小心给了它别的东西，就会产生无意义的结果。（sqrt 在 <math.h> 中声明。）所以如果 n 是整数，我们可以用
+按照上述转换规则，该表达式被转换为指定的类型。强制类型转换的精确含义是：如同把表达式赋给一个指定类型的变量，然后用这个变量代替整个构造。例如，库例程 `sqrt` 期望一个 `double` 参数，如果不小心给了它别的东西，就会产生无意义的结果。（`sqrt` 在 `<math.h>` 中声明。）所以如果 `n` 是整数，我们可以用
 
 ```c
 sqrt((double) n)
 ```
 
 to convert the value of n to double before passing it to sqrt. Note that the cast produces the value of n in the proper type; n itself is not altered. The cast operator has the same high precedence as other unary operators, as summarized in the table at the end of this chapter. 
-
-在把 n 传给 sqrt 之前先把 n 的值转换为 double。注意，强制类型转换只是以正确的类型产生 n 的值；n 本身并没有改变。强制转换运算符与其他一元运算符具有同样高的优先级，如本章末尾的表格所总结。
+在把 `n` 传给 `sqrt` 之前先把 `n` 的值转换为 `double`。注意，强制类型转换只是以正确的类型产生 `n` 的值；`n` 本身并没有改变。强制转换运算符与其他一元运算符具有同样高的优先级，如本章末尾的表格所总结。
 
 If arguments are declared by a function prototype, as the normally should be, the declaration causes automatic coercion of any arguments when the function is called. Thus, given a function prototype for sqrt: 
-
-如果参数是由函数原型声明的（通常也应该这样做），那么该声明会在函数被调用时引起对实参的自动强制转换。于是，给定 sqrt 的函数原型：
+如果参数是由函数原型声明的（通常也应该这样做），那么该声明会在函数被调用时引起对实参的自动强制转换。于是，给定 `sqrt` 的函数原型：
 
 ```c
 double sqrt(double)
 ```
 
 the call
-
 调用
 
 ```c
@@ -708,11 +686,9 @@ root2 = sqrt(2)
 ```
 
 coerces the integer 2 into the double value 2.0 without any need for a cast. 
-
-会把整数 2 强制转换为 double 值 2.0，而不需要任何强制转换。
+会把整数 `2` 强制转换为 `double` 值 `2.0`，而不需要任何强制转换。
 
 The standard library includes a portable implementation of a pseudo-random number generator and a function for initializing the seed; the former illustrates a cast: 
-
 标准库包含一个伪随机数生成器的可移植实现和一个用于初始化种子的函数；前者演示了强制转换的用法：
 
 ```c
@@ -733,14 +709,50 @@ void srand(unsigned int seed)
 ```
 
 Exercise 2-3. Write a function htoi(s), which converts a string of hexadecimal digits (including an optional 0x or 0X) into its equivalent integer value. The allowable digits are 0 through 9, a through f, and A through F. 
+练习 2-3. 编写函数 `htoi(s)`，把一个由十六进制数字组成的字符串（包括可选的 `0x` 或 `0X` 前缀）转换为等价的整数值。允许的数字包括 0 到 9、a 到 f 以及 A 到 F。
 
-练习 2-3. 编写函数 htoi(s)，把一个由十六进制数字组成的字符串（包括可选的 0x 或 0X 前缀）转换为等价的整数值。允许的数字包括 0 到 9、a 到 f 以及 A 到 F。
+```c
+#include <stdio.h>
+
+int htoi(const char *s) {
+    int num = 0;
+
+    if (s == NULL) return 0;
+    if (s[0] != '0') return 0;
+    if (s[1] != 'X' && s[1] != 'x') return 0;
+
+    for (int i = 2; s[i] != '\0'; i++) {
+        char c = s[i];
+        int digit;
+
+        if (c >= '0' && c <= '9')
+            digit = c - '0';           /* 0~9 */
+        else if (c >= 'a' && c <= 'f')
+            digit = c - 'a' + 10;      /* a~f → 10~15 */
+        else if (c >= 'A' && c <= 'F')
+            digit = c - 'A' + 10;      /* A~F → 10~15 */
+        else
+            return 0;                  /* 白名单之外，拒绝 */
+
+        num = num * 16 + digit;        /* ← 位权，千万别忘 */
+    }
+    return num;
+}
+
+int main(void) {
+    char *s1 = "0xAABBCC";
+    char *s2 = "0X123abc";
+    printf("%s=%d\n", s1, htoi(s1));   /* 11191564 */
+    printf("%s=%d\n", s2, htoi(s2));   /* 1194684 */
+    return 0;
+}
+
+```
 
 ## 2.8 Increment and Decrement Operators
 
 C provides two unusual operators for incrementing and decrementing variables. The increment operator ++ adds 1 to its operand, while the decrement operator -- subtracts 1. We have frequently used ++ to increment variables, as in 
-
-C 提供了两个不寻常的运算符用于变量的递增和递减。递增运算符 ++ 给操作数加 1，而递减运算符 -- 减 1。我们已经多次用 ++ 使变量递增，如下所示：
+C 提供了两个不寻常的运算符用于变量的递增和递减。递增运算符 `++` 给操作数加 `1`，而递减运算符 `--` 减 `1`。我们已经多次用 `++` 使变量递增，如下所示：
 
 ```c
 if (c == '\n')
@@ -748,7 +760,6 @@ if (c == '\n')
 ```
 
 and in
-
 以及
 
 ```c
@@ -759,15 +770,13 @@ if (c == '\n') {
 ```
 
 The unusual aspect is that ++ and -- may be used either as prefix operators (before the variable, as in ++n), or postfix operators (after the variable: n++). In both cases, the effect is to increment n. But the expression ++n increments n before its value is used, while n++ increments n after its value has been used. This means that in a context where the value is being used, not just the effect, ++n and n++ are different. If n is 5, then 
-
-不寻常之处在于，++ 和 -- 既可以用作前缀运算符（在变量之前，如 ++n），也可以用作后缀运算符（在变量之后：n++）。在这两种情况下，效果都是使 n 递增。但表达式 ++n 在使用 n 的值之前递增 n，而 n++ 在用过 n 的值之后再递增 n。这意味着，在用到值而不仅仅是效果的上下文中，++n 和 n++ 是不同的。如果 n 是 5，那么
+不寻常之处在于`，++` 和 `--` 既可以用作前缀运算符（在变量之前，如 `++n`），也可以用作后缀运算符（在变量之后：`n++`）。在这两种情况下，效果都是使 `n` 递增。但表达式 `++n` 在使用 `n` 的值之前递增 `n`，而 `n++` 在用过 `n` 的值之后再递增 `n`。这意味着，在用到值而不仅仅是效果的上下文中，`++n` 和 `n++` 是不同的。如果 `n` 是 `5`，那么
 
 ```c
 x = n++;
 ```
 
 sets x to 5, but 
-
 把 x 置为 5，而
 
 ```c
@@ -775,11 +784,9 @@ x = ++n;
 ```
 
 sets x to 6. In both cases, n becomes 6. The increment and decrement operators can only be applied to variables; an expression like (i+j)++ is illegal. 
-
-把 x 置为 6。两种情况下 n 都变成 6。递增和递减运算符只能应用于变量；像 (i+j)++ 这样的表达式是非法的。
+把 x 置为 6。两种情况下 n 都变成 6。递增和递减运算符只能应用于变量；像 `(i+j)++` 这样的表达式是非法的。
 
 In a context where no value is wanted, just the incrementing effect, as in 
-
 在不需要值、只需要递增效果的上下文中，如下所示：
 
 ```c
@@ -789,7 +796,7 @@ if (c == '\n')
 
 prefix and postfix are the same. But there are situations where one or the other is specifically called for. For instance, consider the function squeeze(s,c), which removes all occurrences of the character c from the string s. 
 
-在这些情况下，前缀和后缀是相同的。但有些情况却明确要求使用其中之一。例如，考虑函数 squeeze(s,c)，它从字符串 s 中删除所有出现的字符 c。
+在这些情况下，前缀和后缀是相同的。但有些情况却明确要求使用其中之一。例如，考虑函数 `squeeze(s,c)`，它从字符串 s 中删除所有出现的字符 c。
 
 ```c
 /* squeeze: delete all c from s */
@@ -805,7 +812,6 @@ void squeeze(char s[], int c)
 ```
 
 Each time a non-c occurs, it is copied into the current j position, and only then is j incremented to be ready for the next character. This is exactly equivalent to 
-
 每当出现一个非 c 的字符时，就把它复制到当前 j 的位置，然后才递增 j，为下一个字符做好准备。这恰好等价于
 
 ```c
@@ -816,8 +822,7 @@ if (s[i] != c) {
 ```
 
 Another example of a similar construction comes from the getline function that we wrote in Chapter 1, where we can replace 
-
-另一个类似结构的例子来自我们在第 1 章编写的 getline 函数，其中我们可以把
+另一个类似结构的例子来自我们在第 1 章编写的 `getline` 函数，其中我们可以把
 
 ```c
 if (c == '\n') {
@@ -827,7 +832,6 @@ if (c == '\n') {
 ```
 
 by the more compact 
-
 替换为更紧凑的
 
 ```c
@@ -836,8 +840,7 @@ if (c == '\n')
 ```
 
 As a third example, consider the standard function strcat(s,t), which concatenates the string t to the end of string s. strcat assumes that there is enough space in s to hold the combination. As we have written it, strcat returns no value; the standard library version returns a pointer to the resulting string. 
-
-作为第三个例子，考虑标准函数 strcat(s,t)，它把字符串 t 连接到字符串 s 的末尾。strcat 假定 s 中有足够的空间存放合并后的结果。按我们所写的方式，strcat 不返回值；标准库的版本返回一个指向结果字符串的指针。
+作为第三个例子，考虑标准函数 `strcat(s,t)`，它把字符串 t 连接到字符串 s 的末尾。strcat 假定 s 中有足够的空间存放合并后的结果。按我们所写的方式，strcat 不返回值；**标准库的版本返回一个指向结果字符串的指针**。
 
 ```c
 /* strcat: concatenate t to end of s; s must be big enough */
@@ -853,11 +856,9 @@ void strcat(char s[], char t[])
 ```
 
 As each member is copied from t to s, the postfix ++ is applied to both i and j to make sure that they are in position for the next pass through the loop. 
-
 当每个字符从 t 复制到 s 时，后缀 ++ 同时作用于 i 和 j，以确保它们在下一轮循环时处于正确的位置。
 
 Exercise 2-4. Write an alternative version of squeeze(s1,s2) that deletes each character in s1 that matches any character in the string s2. 
-
 练习 2-4. 编写 squeeze(s1,s2) 的另一个版本，它删除 s1 中与字符串 s2 中任何字符相匹配的每个字符。
 
 Exercise 2-5. Write the function any(s1,s2), which returns the first location in a string s1 where any character from the string s2 occurs, or -1 if s1 contains no characters from s2. (The standard library function strpbrk does the same job but returns a pointer to the location.) 
@@ -867,8 +868,7 @@ Exercise 2-5. Write the function any(s1,s2), which returns the first location in
 ## 2.9 Bitwise Operators
 
 C provides six operators for bit manipulation; these may only be applied to integral operands, that is, char, short, int, and long, whether signed or unsigned. 
-
-C 提供了六个用于位操作的运算符；它们只能应用于整型操作数，即 char、short、int 和 long，无论带符号还是无符号。
+C 提供了六个用于**位操作的运算符**；它们只能应用于整型操作数，即 char、short、int 和 long，无论带符号还是无符号。
 
 ```txt
 & bitwise AND
@@ -880,7 +880,6 @@ C 提供了六个用于位操作的运算符；它们只能应用于整型操作
 ```
 
 The bitwise AND operator & is often used to mask off some set of bits, for example 
-
 按位与运算符 & 常用于屏蔽某些位，例如
 
 ```c
@@ -888,11 +887,9 @@ n = n & 0177;
 ```
 
 sets to zero all but the low-order 7 bits of n. 
-
 把 n 中除低 7 位以外的所有位都置为零。
 
 The bitwise OR operator | is used to turn bits on: 
-
 按位或运算符 | 用于把位打开：
 
 ```c
@@ -900,23 +897,18 @@ x = x | SET_ON;
 ```
 
 sets to one in x the bits that are set to one in SET_ON. 
-
 把 x 中与 SET_ON 中为 1 的位相对应的位都置为 1。
 
 The bitwise exclusive OR operator ^ sets a one in each bit position where its operands have different bits, and zero where they are the same. 
-
-按位异或运算符 ^ 在两个操作数的对应位不同的每个位位置上置 1，在相同的位置上置 0。
+按位异或运算符 `^` 在两个操作数的对应位不同的每个位位置上置 1，在相同的位置上置 0。
 
 One must distinguish the bitwise operators & and | from the logical operators && and ||, which imply left-to-right evaluation of a truth value. For example, if x is 1 and y is 2, then x & y is zero while x && y is one. 
-
-必须把位运算符 & 和 | 与逻辑运算符 && 和 || 区分开，后者意味着从左到右对真值进行求值。例如，如果 x 是 1 而 y 是 2，那么 x & y 为零，而 x && y 为一。
+必须把位运算符 `&` 和 `|` 与逻辑运算符 `&&` 和 `||` 区分开，后者意味着从左到右对真值进行求值。例如，如果 x 是 1 而 y 是 2，那么 x & y 为零，而 x && y 为一。
 
 The shift operators << and >> perform left and right shifts of their left operand by the number of bit positions given by the right operand, which must be non-negative. Thus x << 2 shifts the value of x by two positions, filling vacated bits with zero; this is equivalent to multiplication by 4. Right shifting an unsigned quantity always fits the vacated bits with zero. Right shifting a signed quantity will fill with bit signs ("arithmetic shift") on some machines and with 0-bits ("logical shift") on others. 
-
 移位运算符 << 和 >> 把左操作数按右操作数给出的位数进行左移或右移，右操作数必须是非负的。因此 x << 2 把 x 的值左移两位，空出的位用零填充；这等价于乘以 4。对无符号量右移时，空出的位总是用零填充。对带符号量右移时，在某些机器上用符号位填充（"算术移位"），在另一些机器上用 0 位填充（"逻辑移位"）。
 
 The unary operator ~ yields the one's complement of an integer; that is, it converts each 1-bit into a 0-bit and vice versa. For example 
-
 一元运算符 ~ 求整数的反码（one's complement）；也就是说，它把每个 1 位变成 0 位，反之亦然。例如
 
 ```c
@@ -924,11 +916,9 @@ x = x & ~077
 ```
 
 sets the last six bits of x to zero. Note that x & ~077 is independent of word length, and is thus preferable to, for example, x & 0177700, which assumes that x is a 16-bit quantity. The portable form involves no extra cost, since ~077 is a constant expression that can be evaluated at compile time. 
-
 把 x 的最后六位置为零。注意，x & ~077 与字长无关，因此比例如 x & 0177700 这样假定 x 是 16 位量的写法更好。可移植的形式并不增加额外开销，因为 ~077 是可以在编译时求值的常量表达式。
 
 As an illustration of some of the bit operators, consider the function getbits(x,p,n) that returns the (right adjusted) n-bit field of x that begins at position p. We assume that bit position 0 is at the right end and that n and p are sensible positive values. For example, getbits(x,4,3) returns the three bits in positions 4, 3 and 2, right-adjusted. 
-
 作为对一些位运算符的示例说明，考虑函数 getbits(x,p,n)，它返回 x 中从位置 p 开始的（右对齐的）n 位字段。我们假定位位置 0 位于右端，且 n 和 p 是合理的正值。例如，getbits(x,4,3) 返回位置 4、3 和 2 的三位，右对齐。
 
 ```c
@@ -940,25 +930,20 @@ unsigned getbits(unsigned x, int p, int n)
 ```
 
 The expression x >> (p+1-n) moves the desired field to the right end of the word. ~0 is all 1-bits; shifting it left n positions with ~0<<n places zeros in the rightmost n bits; complementing that with ~ makes a mask with ones in the rightmost n bits. 
-
-表达式 x >> (p+1-n) 把所需的字段移动到字的右端。~0 是全 1 位；用 ~0<<n 把它左移 n 位，就把最右边的 n 位置成了零；再用 ~ 求补，就得到一个最右边 n 位为 1 的掩码。
+表达式 `x >> (p+1-n)` 把所需的字段移动到字的右端。~0 是全 1 位；用 ~0<<n 把它左移 n 位，就把最右边的 n 位置成了零；再用 ~ 求补，就得到一个最右边 n 位为 1 的掩码。
 
 Exercise 2-6. Write a function setbits(x,p,n,y) that returns x with the n bits that begin at position p set to the rightmost n bits of y, leaving the other bits unchanged. 
-
 练习 2-6. 编写函数 setbits(x,p,n,y)，它返回把 x 中从位置 p 开始的 n 个位设置为 y 最右边 n 位之后的值，其余各位不变。
 
 Exercise 2-7. Write a function invert(x,p,n) that returns x with the n bits that begin at position p inverted (i.e., 1 changed into 0 and vice versa), leaving the others unchanged. 
-
 练习 2-7. 编写函数 invert(x,p,n)，它返回把 x 中从位置 p 开始的 n 个位取反（即 1 变成 0，反之亦然）之后的值，其余各位不变。
 
 Exercise 2-8. Write a function rightrot(x,n) that returns the value of the integer x rotated to the right by n positions. 
-
 练习 2-8. 编写函数 rightrot(x,n)，它返回整数 x 向右旋转 n 个位置后的值。
 
 ## 2.10 Assignment Operators and Expressions
 
 An expression such as 
-
 像下面这样的表达式
 
 ```c
@@ -966,7 +951,6 @@ i = i + 2
 ```
 
 in which the variable on the left side is repeated immediately on the right, can be written in the compressed form 
-
 其中左边的变量在右边紧邻处重复出现，它可以写成压缩形式
 
 ```c
@@ -974,11 +958,9 @@ i += 2
 ```
 
 The operator += is called an assignment operator. 
-
 运算符 += 称为赋值运算符（assignment operator）。
 
 Most binary operators (operators like + that have a left and right operand) have a corresponding assignment operator op=, where op is one of 
-
 大多数二元运算符（像 + 这样有左、右操作数的运算符）都有一个对应的赋值运算符 op=，其中 op 可以是
 
 ```c
@@ -986,7 +968,6 @@ Most binary operators (operators like + that have a left and right operand) have
 ```
 
 If expr1 and expr2 are expressions, then 
-
 如果 expr1 和 expr2 是表达式，那么
 
 ```c
@@ -994,7 +975,6 @@ expr1 op= expr2
 ```
 
 is equivalent to 
-
 等价于
 
 ```c
@@ -1002,7 +982,6 @@ expr1 = (expr1) op (expr2)
 ```
 
 except that expr1 is computed only once. Notice the parentheses around expr2: 
-
 只是 expr1 只计算一次。注意 expr2 两边的圆括号：
 
 ```c
@@ -1010,7 +989,6 @@ x *= y + 1
 ```
 
 means 
-
 表示
 
 ```c
@@ -1018,7 +996,6 @@ x = x * (y + 1)
 ```
 
 rather than 
-
 而不是
 
 ```c
@@ -1026,7 +1003,6 @@ x = x * y + 1
 ```
 
 As an example, the function bitcount counts the number of 1-bits in its integer argument. 
-
 例如，函数 bitcount 统计其整型参数中值为 1 的位的数目。
 
 ```c
@@ -1043,23 +1019,20 @@ int bitcount(unsigned x)
 ```
 
 Declaring the argument x to be an unsigned ensures that when it is right-shifted, vacated bits will be filled with zeros, not sign bits, regardless of the machine the program is run on. 
-
 把参数 x 声明为 unsigned 确保了当它右移时，空出的位用零而不是符号位填充，而与程序运行的机器无关。
 
 Quite apart from conciseness, assignment operators have the advantage that they correspond better to the way people think. We say "add 2 to i" or "increment i by 2", not "take i, add 2, then put the result back in i". Thus the expression i += 2 is preferable to i = i+2. In addition, for a complicated expression like 
 
-除了简洁之外，赋值运算符还有一个优点：它们更符合人们的思维方式。我们说"把 2 加到 i 上"或"把 i 增加 2"，而不是"取 i，加 2，然后把结果放回 i"。因此表达式 i += 2 比 i = i+2 更好。此外，对于像下面这样的复杂表达式
+除了简洁之外，赋值运算符还有一个优点：它们更符合人们的思维方式。我们说"把 2 加到 i 上"或"把 i 增加 2"，而不是"取 i，加 2，然后把结果放回 i"。因此表达式 `i += 2` 比 `i = i+2` 更好。此外，对于像下面这样的复杂表达式
 
 ```c
 yyval[ypv[p3+p4] + yypv[p1]] += 2 
 ```
 
 the assignment operator makes the code easier to understand, since the reader doesn't have to check painstakingly that two long expressions are indeed the same, or to wonder why they're not. And an assignment operator may even help a compiler to produce efficient code. 
-
 赋值运算符使代码更易于理解，因为读者不必费力检查两个长表达式是否确实相同，也不必纳闷为什么它们不同。而且赋值运算符甚至可能有助于编译器产生更高效的代码。
 
 We have already seen that the assignment statement has a value and can occur in expressions; the most common example is 
-
 我们已经看到赋值语句有值并且可以出现在表达式中；最常见的例子是
 
 ```c
@@ -1068,21 +1041,17 @@ while ((c = getchar()) != EOF)
 ```
 
 The other assignment operators (+=, -=, etc.) can also occur in expressions, although this is less frequent. 
-
 其他赋值运算符（+=、-= 等）也可以出现在表达式中，尽管这不太常见。
 
 In all such expressions, the type of an assignment expression is the type of its left operand, and the value is the value after the assignment. 
-
 在所有这类表达式中，赋值表达式的类型是其左操作数的类型，其值是赋值之后的值。
 
 Exercise 2-9. In a two's complement number system, x &= (x-1) deletes the rightmost 1-bit in x. Explain why. Use this observation to write a faster version of bitcount. 
-
 练习 2-9. 在二进制补码数系统中，x &= (x-1) 删除 x 中最右边的值为 1 的位。请解释原因。利用这一观察写一个更快的 bitcount 版本。
 
 ## 2.11 Conditional Expressions
 
 The statements 
-
 下面的语句
 
 ```c
@@ -1093,7 +1062,6 @@ else
 ```
 
 compute in z the maximum of a and b. The conditional expression, written with the ternary operator "?:", provides an alternate way to write this and similar constructions. In the expression 
-
 在 z 中计算出 a 和 b 的最大值。用三元运算符 “?:” 书写的条件表达式提供了编写此类及类似构造的另一种方式。在表达式
 
 ```c
@@ -1101,7 +1069,6 @@ expr1 ? expr2 : expr3
 ```
 
 the expression expr1 is evaluated first. If it is non-zero (true), then the expression expr2 is evaluated, and that is the value of the conditional expression. Otherwise expr3 is evaluated, and that is the value. Only one of expr2 and expr3 is evaluated. Thus to set z to the maximum of a and b, 
-
 中，先计算表达式 expr1。如果它非零（真），则计算表达式 expr2，其值就是该条件表达式的值。否则计算 expr3，其值就是表达式的值。expr2 和 expr3 中只有一个会被计算。因此，要把 z 置为 a 和 b 的最大值，
 
 ```c
@@ -1109,7 +1076,6 @@ z = (a > b) ? a : b; /* z = max(a, b) */
 ```
 
 It should be noted that the conditional expression is indeed an expression, and it can be used wherever any other expression can be. If expr2 and expr3 are of different types, the type of the result is determined by the conversion rules discussed earlier in this chapter. For example, if f is a float and n an int, then the expression 
-
 应当注意，条件表达式确实是一个表达式，它可以用于任何其他表达式可以出现的地方。如果 expr2 和 expr3 的类型不同，结果的类型就由本章前面讨论的转换规则确定。例如，如果 f 是 float 而 n 是 int，那么表达式
 
 ```c
@@ -1117,15 +1083,12 @@ It should be noted that the conditional expression is indeed an expression, and 
 ```
 
 is of type float regardless of whether n is positive. 
-
 的类型是 float，而不管 n 是否为正。
 
 Parentheses are not necessary around the first expression of a conditional expression, since the precedence of ?: is very low, just above assignment. They are advisable anyway, however, since they make the condition part of the expression easier to see. 
-
 条件表达式的第一个表达式周围不需要圆括号，因为 ?: 的优先级非常低，仅高于赋值。不过还是建议加圆括号，因为这样使表达式的条件部分更容易看清。
 
 The conditional expression often leads to succinct code. For example, this loop prints n elements of an array, 10 per line, with each column separated by one blank, and with each line (including the last) terminated by a newline. 
-
 条件表达式常常能写出简洁的代码。例如，下面这个循环打印数组的 n 个元素，每行 10 个，每列之间用一个空格分隔，每行（包括最后一行）以换行符结束。
 
 ```c
@@ -1134,7 +1097,6 @@ for (i = 0; i < n; i++)
 ```
 
 A newline is printed after every tenth element, and after the n-th. All other elements are followed by one blank. This might look tricky, but it's more compact than the equivalent ifelse. Another good example is 
-
 每第十个元素之后以及第 n 个元素之后打印一个换行符。所有其他元素后面跟一个空格。这看起来可能有些难懂，但它比等价的 if-else 结构更紧凑。另一个好例子是
 
 ```c
@@ -1142,27 +1104,22 @@ printf("You have %d items%s.\n", n, n==1 ? "" : "s");
 ```
 
 Exercise 2-10. Rewrite the function lower, which converts upper case letters to lower case, with a conditional expression instead of if-else. 
-
 练习 2-10. 重写 lower 函数（它把大写字母转换为小写），用条件表达式代替 if-else。
 
 ## 2.12 Precedence and Order of Evaluation
 
-Table 2.1 summarizes the rules for precedence and associativity of all operators, including those that we have not yet discussed. Operators on the same line have the same precedence; rows are in order of decreasing precedence, so, for example, *, /, and % all have the same precedence, which is higher than that of binary + and -. The "operator" () refers to function call. The operators -> and . are used to access members of structures; they will be covered in Chapter 6, along with sizeof (size of an object). Chapter 5 discusses * (indirection through a pointer) and & (address of an object), and Chapter 3 discusses the comma operator.
-
-表 2.1 总结了所有运算符的优先级和结合性规则，其中包括我们尚未讨论的那些。同一行上的运算符具有相同的优先级；各行按优先级递减的顺序排列，因此，比如 *、/ 和 % 的优先级相同，且高于二元 + 和 -。"运算符" () 指函数调用。运算符 -> 和 . 用于访问结构的成员；它们将与 sizeof（对象的大小）一起在第 6 章讲述。第 5 章讨论 *（通过指针的间接访问）和 &（对象的地址），第 3 章讨论逗号运算符。
+Table 2.1 summarizes the rules for precedence and associativity of all operators, including those that we have not yet discussed. Operators on the same line have the same precedence; rows are in order of decreasing precedence, so, for example, `*`, `/`, and `%` all have the same precedence, which is higher than that of binary `+` and `-`. The "operator" `()` refers to function call. The operators `->` and `.` are used to access members of structures; they will be covered in Chapter 6, along with `sizeof` (size of an object). Chapter 5 discusses `*` (indirection through a pointer) and `&` (address of an object), and Chapter 3 discusses the comma operator.
+表 2.1 总结了所有运算符的优先级和结合性规则，其中包括我们尚未讨论的那些。同一行上的运算符具有相同的优先级；各行按优先级递减的顺序排列，因此，比如 `*`、`/` 和 `%` 的优先级相同，且高于二元 `+` 和 `-`。"运算符" `()` 指函数调用。运算符 `->` 和 `.` 用于访问结构的成员；它们将与 `sizeof`（对象的大小）一起在第 6 章讲述。第 5 章讨论 `*`（通过指针的间接访问）和 `&`（对象的地址），第 3 章讨论逗号运算符。
 
 <table><tr><td>Operators</td><td>Associativity</td></tr><tr><td>() [] -&gt; .</td><td>left to right</td></tr><tr><td>! ~ ++ -- + - * (type) sizeof</td><td>right to left</td></tr><tr><td>* / %</td><td>left to right</td></tr><tr><td>+ -</td><td>left to right</td></tr><tr><td>&lt;&lt; &gt;&gt;</td><td>left to right</td></tr><tr><td>&lt; &lt;= &gt; &gt;=</td><td>left to right</td></tr><tr><td>== !=</td><td>left to right</td></tr><tr><td>&amp;</td><td>left to right</td></tr><tr><td>^</td><td>left to right</td></tr><tr><td>|</td><td>left to right</td></tr><tr><td>&amp;&amp;</td><td>left to right</td></tr><tr><td>| |</td><td>left to right</td></tr><tr><td>?:</td><td>right to left</td></tr><tr><td>= += -= *= /= %= &amp;= ^= |= &lt;&lt;= &gt;&gt;=</td><td>right to left</td></tr><tr><td>,</td><td>left to right</td></tr></table>
 
 Unary & +, -, and * have higher precedence than the binary forms.
-
 一元的 &、+、- 和 * 比相应的二元形式具有更高的优先级。
 
 Table 2.1: Precedence and Associativity of Operators
-
 表 2.1：运算符的优先级与结合性
 
 Note that the precedence of the bitwise operators &, ^, and | falls below == and !=. This implies that bit-testing expressions like 
-
 注意，位运算符 &、^ 和 | 的优先级低于 == 和 !=。这意味着像下面这样的位测试表达式
 
 ```c
@@ -1170,23 +1127,19 @@ if ((x & MASK) == 0) ...
 ```
 
 must be fully parenthesized to give proper results. 
-
 必须完全加上圆括号才能得到正确的结果。
 
-C, like most languages, does not specify the order in which the operands of an operator are evaluated. (The exceptions are &&, ||, ?:, and `,'.) For example, in a statement like 
-
-C 同大多数语言一样，不规定运算符各操作数的求值顺序。（例外是 &&、||、?: 和 `,'。）例如，在像下面这样的语句中
+C, like most languages, does not specify the order in which the operands of an operator are evaluated. (The exceptions are `&&`, `||`, `?:`, and `,`.) For example, in a statement like
+C 同大多数语言一样，不规定运算符各操作数的求值顺序。（例外是 `&&`、`||`、`?:` 和 `,`。）例如，在像下面这样的语句中
 
 ```c
 x = f() + g();
 ```
 
 f may be evaluated before g or vice versa; thus if either f or g alters a variable on which the other depends, x can depend on the order of evaluation. Intermediate results can be stored in temporary variables to ensure a particular sequence. 
-
 f 可能先于 g 求值，也可能相反；因此，如果 f 或 g 任何一个改变了另一个所依赖的变量，x 的值就可能取决于求值顺序。可以把中间结果存放到临时变量中，以确保特定的顺序。
 
 Similarly, the order in which function arguments are evaluated is not specified, so the statement 
-
 类似地，函数参数的求值顺序也没有规定，因此语句
 
 ```c
@@ -1194,15 +1147,15 @@ printf("%d %d\n", ++n, power(2, n)); /* WRONG */
 ```
 
 can produce different results with different compilers, depending on whether n is incremented before power is called. The solution, of course, is to write 
-
 在不同的编译器上可能产生不同的结果，取决于在调用 power 之前 n 是否被递增。解决办法当然是写成
 
 ```c
 printf("%d %d\n", n, power(2, n));
 ```
 
-Function calls, nested assignment statements, and increment and decrement operators cause "side effects" - some variable is changed as a by-product of the evaluation of an expression. In any expression involving side effects, there can be subtle dependencies on the order in which variables taking part in the expression are updated. One unhappy situation is typified by the statement 
+> 这里想说的是：同一个 `printf` 里既 `++n` 又用 `n`，先算哪个参数编译器说了算，所以结果不可移植。解决方式就是 K&R 给的：**别在一个表达式（或一条语句）里让同一个变量既被修改又被使用**，拆开写最稳。
 
+Function calls, nested assignment statements, and increment and decrement operators cause "side effects" - some variable is changed as a by-product of the evaluation of an expression. In any expression involving side effects, there can be subtle dependencies on the order in which variables taking part in the expression are updated. One unhappy situation is typified by the statement 
 函数调用、嵌套的赋值语句、以及递增和递减运算符都会产生"副作用"——某些变量作为表达式求值的副产品而被改变。在任何涉及副作用的表达式中，都可能出现对表达式中各变量更新顺序的微妙依赖。一个令人不快的情形可以用下面的语句作为典型：
 
 ```c
@@ -1210,9 +1163,7 @@ a[i] = i++;
 ```
 
 The question is whether the subscript is the old value of i or the new. Compilers can interpret this in different ways, and generate different answers depending on their interpretation. The standard intentionally leaves most such matters unspecified. When side effects (assignment to variables) take place within an expression is left to the discretion of the compiler, since the best order depends strongly on machine architecture. (The standard does specify that all side effects on arguments take effect before a function is called, but that would not help in the call to printf above.) 
-
-问题是下标是 i 的旧值还是新值。编译器可以对此有不同的解释，并根据各自的解释产生不同的答案。标准有意把这类问题留作未规定。副作用（对变量的赋值）在表达式中何时发生由编译器自行决定，因为最好的顺序在很大程度上取决于机器体系结构。（标准确实规定了参数上的所有副作用都发生在函数被调用之前，但这对上面的 printf 调用没有帮助。）
+问题是下标是 i 的旧值还是新值。编译器可以对此有不同的解释，并根据各自的解释产生不同的答案。标准有意把这类问题留作未规定。副作用（对变量的赋值）在表达式中何时发生由编译器自行决定，因为最好的顺序在很大程度上**取决于机器体系结构**。（标准确实规定了参数上的所有副作用都发生在函数被调用之前，但这对上面的 printf 调用没有帮助。）
 
 The moral is that writing code that depends on order of evaluation is a bad programming practice in any language. Naturally, it is necessary to know what things to avoid, but if you don't know how they are done on various machines, you won't be tempted to take advantage of a particular implementation.
-
 其教训是：编写依赖求值顺序的代码，在任何语言中都是不好的编程习惯。当然，有必要知道哪些事情应当避免；但如果你不知道它们在各种机器上是怎样实现的，你就不会想去利用某个特定实现的特性。 
