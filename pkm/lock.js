@@ -902,7 +902,7 @@ window.__pkmInitWidgets = window.__pkmInitWidgets || function () {
   var autoKey = KEY in localStorage ? KEY : (function () {
     var q = location.pathname.split('/');
     for (var i = q.length - 2; i >= 1; i--) {
-      var x = 'pkm.pass.' + q.slice(0, i + 1).join('/') + '/README.html';
+      var x = 'pkm.pass.' + q.slice(0, i + 1).join('/') + '/index.html';
       if (x in localStorage) return x;
     }
     return null;
