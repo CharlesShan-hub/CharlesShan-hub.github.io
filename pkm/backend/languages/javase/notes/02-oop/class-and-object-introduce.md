@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef69"
 title: class-and-object-introduce
 tags:
   - note

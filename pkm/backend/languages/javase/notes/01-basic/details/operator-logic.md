@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef5a"
 title: operator-logic
 tags:
   - note

@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ed12"
 title: xxljob-glue-mode
 tags:
   - note

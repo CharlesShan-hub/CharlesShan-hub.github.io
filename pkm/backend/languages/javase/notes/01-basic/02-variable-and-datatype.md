@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef1f"
 title: 变量与数据类型
 tags:
   - catalog

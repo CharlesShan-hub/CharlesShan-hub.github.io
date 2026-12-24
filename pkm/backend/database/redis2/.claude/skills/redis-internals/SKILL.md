@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ed7b"
 name: redis-internals
 description: "《Redis设计与实现》共读 Skill，用于解释 Redis 底层数据结构、持久化、集群、过期淘汰等实现原理"
 ---

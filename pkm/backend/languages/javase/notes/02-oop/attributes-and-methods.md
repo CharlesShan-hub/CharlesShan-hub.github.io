@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef68"
 title: attributes-and-methods
 tags:
   - note

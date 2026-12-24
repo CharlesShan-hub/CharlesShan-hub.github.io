@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef26"
 title: array-operate
 tags:
   - note

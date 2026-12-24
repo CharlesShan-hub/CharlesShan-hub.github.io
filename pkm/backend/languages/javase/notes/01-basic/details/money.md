@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef55"
 title: Java 发行版
 tags:
   - note

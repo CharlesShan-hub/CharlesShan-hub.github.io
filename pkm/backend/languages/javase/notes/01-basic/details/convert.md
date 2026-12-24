@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef33"
 title: 类型转换
 tags:
   - note

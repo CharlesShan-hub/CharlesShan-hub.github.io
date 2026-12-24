@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693f074"
 title: msys2简介
 tags:
 date: 2026-10-08

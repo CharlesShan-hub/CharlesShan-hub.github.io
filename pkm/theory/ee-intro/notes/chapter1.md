@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693f2fd"
 title: 电路的基本概念和基本定义
 tags:
   - note

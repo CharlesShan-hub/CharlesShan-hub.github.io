@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693f2eb"
 title: image-sampling
 tags:
   - attachment

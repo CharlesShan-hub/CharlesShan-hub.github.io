@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef63"
 title: Java版本
 tags:
   - note

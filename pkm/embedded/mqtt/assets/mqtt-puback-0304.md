@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693f126"
 title: mqtt-puback-0304
 tags:
   - note

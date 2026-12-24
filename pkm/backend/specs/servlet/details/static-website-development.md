@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693f03d"
 title: static-website-development
 tags:
   - note

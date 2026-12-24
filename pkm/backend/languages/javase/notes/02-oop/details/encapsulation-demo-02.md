@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef6b"
 title: encapsulation-demo-02
 tags:
   - attachment

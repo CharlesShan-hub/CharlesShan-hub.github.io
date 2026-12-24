@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef25"
 title: array-multy
 tags:
   - note

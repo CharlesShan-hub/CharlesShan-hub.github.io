@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693f127"
 title: mqtt-pubcomp-0307
 tags:
   - note

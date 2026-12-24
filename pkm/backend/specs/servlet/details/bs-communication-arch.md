@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693f032"
 title: bs-communication-arch
 tags:
   - note

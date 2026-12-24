@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693f0d7"
 title: C语言
 tags: [catalog]
 date: 2026-10-06
@@ -48,7 +49,7 @@ comment:
 
 ## 书
 
-- K&R《C 程序设计语言》：[中英对照](books/knr/catalog.md) · [目录](details/k-and-r-toc.md)
+- K&R《C 程序设计语言》：[中英对照](../../ebooks/knr/catalog.md) · [目录](details/k-and-r-toc.md)
 - 《C Primer Plus》：[目录](details/c-primer-plus-toc.md)
 - 《C 和指针》：[目录](details/pointers-on-c-toc.md)
 - 《C 专家编程》：[目录](details/expert-c-programming-toc.md)

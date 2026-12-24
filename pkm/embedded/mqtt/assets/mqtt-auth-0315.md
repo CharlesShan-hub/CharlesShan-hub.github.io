@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693f120"
 title: mqtt-auth-0315
 tags:
   - note

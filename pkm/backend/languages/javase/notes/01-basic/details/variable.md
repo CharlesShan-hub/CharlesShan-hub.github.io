@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef62"
 title: variable
 tags:
   - note

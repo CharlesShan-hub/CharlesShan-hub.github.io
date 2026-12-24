@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef3b"
 title: 轻松时刻
 tags:
   - note

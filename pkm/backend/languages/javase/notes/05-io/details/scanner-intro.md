@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef8b"
 title: scanner-intro
 tags:
   - note

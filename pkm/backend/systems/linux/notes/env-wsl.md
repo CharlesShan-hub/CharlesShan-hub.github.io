@@ -1,3 +1,7 @@
+---
+pkm_id: "n_1a2a693f065"
+---
+
 # WSL上的linux配置
 
 wsl上屏蔽windows上的配置

@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef64"
 title: 01-oop-basic
 tags:
   - note

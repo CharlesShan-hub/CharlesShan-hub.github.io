@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef57"
 title: operator-assign
 tags:
   - note

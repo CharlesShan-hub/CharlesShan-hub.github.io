@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693efd9"
 title: why-use-rabbitmq
 tags:
   - note

@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693f125"
 title: mqtt-pingresp-0313
 tags:
   - note

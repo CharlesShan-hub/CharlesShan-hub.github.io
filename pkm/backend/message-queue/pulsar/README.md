@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693efc3"
 title: README
 tags:
   - catalog
@@ -13,7 +14,7 @@ comment:
 
 ## 电子书 - Apache Pulsar in Action
 
-[README](books/apache-pulsar-in-action/README.md)
+[README](../../../ebooks/apache-pulsar-in-action/README.md)
 
 ## 参考资料
 

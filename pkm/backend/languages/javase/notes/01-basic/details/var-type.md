@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef61"
 title: var-type
 tags:
   - note

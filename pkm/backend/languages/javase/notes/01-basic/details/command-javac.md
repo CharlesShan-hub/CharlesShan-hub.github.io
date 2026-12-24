@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef2d"
 title: command-javac
 tags:
   - note

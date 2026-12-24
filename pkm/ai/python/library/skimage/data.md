@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ecfe"
 title: skimage.data
 tags:
   - note

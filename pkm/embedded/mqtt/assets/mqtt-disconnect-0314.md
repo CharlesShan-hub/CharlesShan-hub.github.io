@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693f123"
 title: mqtt-disconnect-0314
 tags:
   - note

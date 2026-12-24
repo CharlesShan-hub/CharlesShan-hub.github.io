@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693f121"
 title: mqtt-connack-0302
 tags:
   - note

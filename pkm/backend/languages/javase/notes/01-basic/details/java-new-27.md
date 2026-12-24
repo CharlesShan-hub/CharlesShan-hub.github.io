@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef4d"
 title: java-new-27
 tags:
   - note

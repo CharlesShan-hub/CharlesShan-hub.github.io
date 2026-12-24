@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693f12c"
 title: mqtt-subscribe-0308
 tags:
   - note

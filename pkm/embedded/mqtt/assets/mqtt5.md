@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693f12f"
 title: mqtt5
 tags:
   - note

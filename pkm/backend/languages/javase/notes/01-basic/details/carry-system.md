@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693ef29"
 title: 进制转换
 tags:
   - note

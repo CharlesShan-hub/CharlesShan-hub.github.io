@@ -1,4 +1,5 @@
 ---
+pkm_id: "n_1a2a693f122"
 title: mqtt-connect-0301
 tags:
   - note
