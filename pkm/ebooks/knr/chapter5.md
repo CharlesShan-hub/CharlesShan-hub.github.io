@@ -2,7 +2,7 @@
 title: K&R C Chapter 5
 tags:
   - book
-date: 2026-12-23
+date: 2026-12-25
 comment:
 ---
 
@@ -360,7 +360,7 @@ char *s;
 ```
 
 are equivalent; we prefer the latter because it says more explicitly that the variable is a pointer. When an array name is passed to a function, the function can at its convenience believe that it has been handed either an array or a pointer, and manipulate it accordingly. It can even use both notations if it seems appropriate and clear. 
-是等价的；我们更喜欢后者，因为它更明确地表明这个变量是一个指针。当数组名被传给函数时，函数可以根据自己的方便，认为交给它的要么是数组要么是指针，并相应地操纵它。如果看起来合适且清晰，它甚至可以两种记号并用。
+是等价的；**我们更喜欢后者，因为它更明确地表明这个变量是一个指针**。当数组名被传给函数时，函数可以根据自己的方便，认为交给它的要么是数组要么是指针，并相应地操纵它。如果看起来合适且清晰，它甚至可以两种记号并用。
 
 It is possible to pass part of an array to a function, by passing a pointer to the beginning of the subarray. For example, if `a` is an array, 
 也可以把数组的一部分传给函数，方法是传一个指向子数组开头的指针。例如，如果 `a` 是一个数组，那么 
@@ -412,11 +412,9 @@ If one is sure that the elements exist, it is also possible to index backwards i
 > 推导就三步
 >
 > 1. 下标运算符 `[]` 的定义是：`E1[E2]` 等价于 `*((E1) + (E2))`。
->     
 > 2. 所以 `a[i]` 就是 `*(a + i)`。
->     
 > 3. 指针加法满足交换律：`a + i` 和 `i + a` 值相同。于是 `*(a + i)` ≡ `*(i + a)`，而 `*(i + a)` 按定义就是 `i[a]`。
->     
+
 ## 5.4 Address Arithmetic
 
 If `p` is a pointer to some element of an array, then `p++` increments `p` to point to the next element, and `p+=i` increments it to point `i` elements beyond where it currently does. These and similar constructions are the simples forms of pointer or address arithmetic. 
@@ -446,6 +444,7 @@ after call to `alloc`:
 
 ![915068de1853c5d0c2cfb84889a1e73daa9e49cf186aa1c45b53ed8f759f838e.jpg](assets/915068de1853c5d0c2cfb84889a1e73daa9e49cf186aa1c45b53ed8f759f838e.jpg)
 
+> 快速理解：这个案例用一个 `static char allocbuf[ALLOCSIZE]` 大字符数组当**私有内存池**，然后用一个指针 `allocp` 标记“下一个空闲位置”。`alloc(n)` 从 `allocp` 开始划出 `n` 个字符，返回旧位置，然后把 `allocp` 往后推 `n`；`afree(p)` 把 `allocp` 拨回 `p`。这确实是在**模拟 `malloc`/`free` 的分配与释放**，但只是最简陋的版本。
 
 ```c
 #define ALLOCSIZE 10000 /* size of available space */
