@@ -3,11 +3,13 @@ title: References
 tags:
   - book
 date: 2026-12-26
-comment:
+comment: 参考文献书目，保留原文不译
 ---
 # References
 
 ## **References**
+
+*（本页为书末参考文献条目，对应正文脚注 [1]–[15]，保留原文未译。）*
 
 [1](chapter02.html#rref1). _A History of Greek Philosophy_, iii (Cambridge, 1969), 372.
 

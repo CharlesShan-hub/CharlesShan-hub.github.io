@@ -3,11 +3,13 @@ title: Further Reading
 tags:
   - book
 date: 2026-12-26
-comment:
+comment: 延伸阅读书目，保留原文不译
 ---
 # Further Reading
 
 ## **Further Reading**
+
+*（本页为延伸阅读书目，保留原文未译。）*
 
 ### **Ancient Sources**
 
