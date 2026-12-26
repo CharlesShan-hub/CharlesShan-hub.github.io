@@ -493,6 +493,12 @@ checks if there's enough room to satisfy a request for `n` characters. If there 
 Pointers and integers are not interchangeable. Zero is the sole exception: the constant zero may be assigned to a pointer, and a pointer may be compared with the constant zero. The symbolic constant `NULL` is often used in place of zero, as a mnemonic to indicate more clearly that this is a special value for a pointer. `NULL` is defined in `<stdio.h>`. We will use `NULL` henceforth. 
 指针和整数不可互换。零是唯一的例外：常量零可以赋给指针，指针也可以与常量零比较。符号常量 `NULL` 常常用作零的替代，作为一种助记手段，更清楚地表明这是指针的一个特殊值。`NULL` 定义在 `<stdio.h>` 中。从现在起我们将使用 `NULL`。
 
+> ```c
+> char *p = NULL;
+> char *q = 0;
+> p == q   // 为真
+> ```
+
 Tests like 
 像下面这样的测试 
 
@@ -666,6 +672,8 @@ void strcpy(char *s, char *t)
 }
 ```
 
+> 因为 `while (*s++ = *t++)` 的**条件表达式本身的值**就是赋值后 `*s` 的值，而循环只关心这个值是不是零。**`'\0'` 的数值就是 0**，所以“和 `'\0'` 比较”和“判断表达式是否为零”是同一件事。
+
 Although this may seem cryptic at first sight, the notational convenience is considerable, and the idiom should be mastered, because you will see it frequently in C programs. 
 虽然初看起来这可能有些晦涩，但这种记号上的便利非常可观，而且应当掌握这个惯用法，因为你会在 C 程序中频繁见到它。
 
@@ -837,6 +845,10 @@ The main new thing is the declaration for `lineptr`:
 ```c
 char *lineptr[MAXLINES];
 ```
+
+> `[]` 优先级高于 `*`。所以 `char *lineptr[MAXLINES];` 的读法是：
+> **`lineptr` 是一个数组（`[]` 先结合），元素是 `char *`（指针）。**
+> 也就是 `char *(lineptr[MAXLINES])`，不是 `char (*lineptr)[MAXLINES]`。
 
 says that `lineptr` is an array of `MAXLINES` elements, each element of which is a pointer to a `char`. That is, `lineptr[i]` is a character pointer, and `*lineptr[i]` is the character it points to, the first character of the `i`-th saved text line. 
 这里主要的新东西是 `lineptr` 的声明：
