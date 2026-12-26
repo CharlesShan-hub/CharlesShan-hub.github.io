@@ -8,11 +8,8 @@ comment:
 
 # Socrates
 
-<<<<<<< Updated upstream
-=======
 [原文](../../../../ebooks/socrates/README.md)
 
->>>>>>> Stashed changes
 ## 简介
 
 《Socrates》是 Oxford University Press “Very Short Introductions（牛津通识读本）”系列的一种。
