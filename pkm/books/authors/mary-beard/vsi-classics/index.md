@@ -8,6 +8,8 @@ comment:
 
 # Classics
 
+[README](../../../../ebooks/oxford/classics/README.md)
+
 ## 简介
 
 《Classics》是 Oxford University Press “Very Short Introductions（牛津通识读本）”系列的一种。
