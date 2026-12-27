@@ -1,0 +1,82 @@
+---
+title: Bacteria
+tags:
+  - book
+  - catalog
+date: 2026-12-27
+comment:
+---
+# Bacteria
+
+- [Cover page](01-cover-page.md)
+- [Halftitle page](02-halftitle-page.md)
+- [Series page](03-series-page.md)
+- [Title page](04-title-page.md)
+- [Copyright page](05-copyright-page.md)
+- [Dedication page](06-dedication-page.md)
+- [Contents](07-contents.md)
+- [Preface](08-preface.md)
+- [Acknowledgements](09-acknowledgements.md)
+- [List of illustrations](10-list-of-illustrations.md)
+- [1 Origins](11-1-origins.md)
+    - What were these bacteria?
+- [2 Evolution](12-2-evolution.md)
+    - Bacteria and their own fight for survival
+    - Bacteria and their place in the world
+    - Bacteria and the biochemical machinery for all living cells
+    - Bacteria and the evolution of herbivores
+    - Bacteria and the evolution of complex organisms
+- [3 Microbiota and microbiome in humans](13-3-microbiota-and-microbiome-in-humans.md)
+    - Bacterial cells outnumber the human cells
+    - Microbiome of the skin
+    - Microbiome of the vagina
+    - Microbiome of the mouth
+    - Microbiota and microbiome of the gut and human evolution
+    - The microbiome and the single cause of disease
+    - Probiotics and faecal transplants
+- [4 Discovery](14-4-discovery.md)
+- [5 Environment and civilization](15-5-environment-and-civilization.md)
+    - Bacterial spoilage of food
+    - Cheese manufacturing
+    - Yogurt manufacture
+    - Probiotics
+    - Sewage disposal
+    - Animal decomposition
+    - Composting
+- [6 Bacterial pathogenesis](16-6-bacterial-pathogenesis.md)
+    - Stages of pathogenesis
+    - Toxins
+    - Virulence factors encoded by ‘foreign’ DNA
+    - Plasmids and pathogenicity
+    - The chromosome and pathogenicity
+    - Pathogenicity islands
+    - Flesh-eating bacteria
+    - Vector-borne diseases
+    - Tooth decay and gum disease
+    - Pandemics
+    - Bacterial toxins as weapons
+- [7 Antibiotics](17-7-antibiotics.md)
+    - Selective toxicity
+    - Quorum sensing
+    - Biofilms
+    - Spectrum of activity
+    - Oral or injectable antibiotics
+    - Why antibiotics may fail
+- [8 Antibiotic resistance](18-8-antibiotic-resistance.md)
+    - Mutations in the bacterial chromosome
+    - Plasmids and mobile structures
+    - Mechanisms of resistance
+    - Antiseptics and biocides
+    - Clinical resistance
+    - Clonality of resistant bacteria
+    - Resistance in the developing world
+    - Resistance in animal bacteria
+    - How to overcome resistance
+- [9 The future](19-9-the-future.md)
+    - The benefits of research into the molecular biology of bacteria
+    - Bacteria as a cause of disease
+    - Bacteria within the modern world
+    - Genetically modified bacteria
+    - Synthetic bacteria
+- [Further reading](20-further-reading.md)
+- [Index](21-index.md)
