@@ -8,7 +8,7 @@ comment:
 
 # Socrates
 
-[原文](../../../../ebooks/socrates/README.md)
+[原文](../../../../ebooks/oxford/socrates/README.md)
 
 ## 简介
 
