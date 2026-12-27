@@ -10,6 +10,14 @@ comment: 中英对照
 ## **Chapter 1** 
 **The Visit**
 
+> 这一章用巴赛神庙这一个案例，反复说同一件事：我们与古希腊罗马之间，有一道由博物馆、殖民史、文本阅读共同构成的鸿沟。古典学不是假装这道鸿沟不存在，而是把这道鸿沟本身当作研究对象。 那些“案例”——博物馆房间、7 米高度、探险家、柏拉图——都是这道鸿沟的不同侧面。
+> 我的理解：
+> 古典学不是“还原古代”，而是探索我们来时的路。书里那座巴赛神庙的雕塑，从希腊宗教圣所高悬七米的墙面，被搬到博物馆射灯下的视线高度，这个“位移”本身就说明，我们看到的从来不是过去本身，而是经过一代代人接手、搬运、重新解释的过去。罗马人占领并使用这座神庙，十九世纪探险家把它运回英国，现代博物馆把它陈列出来，每一个环节都不是“古希腊历史”的固定区间，却都是古典学要处理的内容。历史学像是一个定积分，研究某个固定时期发生了什么；古典学则像变上限积分，上限一直延伸到今天，追问的是“我们与古希腊罗马之间那条来路是怎么一步步走出来的”。
+> 
+> 读柏拉图也是这样。我们不是用柏拉图的框架去理解柏拉图，而是用我们自己的框架去读他，但这个框架恰恰继承自柏拉图以及整个古典传统。我们通过历代大师的框架理解柏拉图，而大师的框架本身又来自柏拉图，这是一个解释学的循环，但正是这个循环构成了古典学的挑战：既承认距离，又辨认亲近。
+> 
+> 所以我理解，古典学真正研究的不是“他们”，而是“我们与他们之间的关系”。作为中国人去研究大英博物馆如何陈设古希腊物品，这同样是古典学，因为陈列方式本身就在塑造今天全世界看到古希腊的方式。变上限积分的上限可以是中国，可以是任何地方，只要那里的人在与古希腊罗马发生关系。
+
 ### In and Out of the Museum
 
 This introduction to _Classics_ begins with a brief visit to a museum. We have chosen the British Museum in London, and one particular room, housing one particular monument that survives from ancient Greece. A museum is a good place to look for ancient Greece and Rome; but this visit will be the starting point for an exploration of _Classics_ that extends far beyond any museum and its objects.
