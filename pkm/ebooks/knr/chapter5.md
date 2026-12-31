@@ -2,7 +2,7 @@
 title: K&R C Chapter 5
 tags:
   - book
-date: 2026-12-25
+date: 2026-12-30
 comment:
 ---
 
@@ -976,13 +976,14 @@ daytab[i][j]    /* [row][col] */
 ```
 
 rather than
+而不是
 
 ```c
 daytab[i,j]     /* WRONG */
 ```
 
 Other than this notational distinction, a two-dimensional array can be treated in much the same way as in other languages. Elements are stored by rows, so the rightmost subscript, or column, varies fastest as elements are accessed in storage order. 
-除了记法上的这点区别外，二维数组的使用方式与其他语言基本相同。元素按行存储，因此按存储顺序访问元素时，最右边的下标（即列）变化最快。
+除了记法上的这点区别外，二维数组的使用方式与其他语言基本相同。元素按行存储，因此按存储顺序访问元素时，**最右边的下标（即列）变化最快**。
 
 An array is initialized by a list of initializers in braces; each row of a two-dimensional array is initialized by a corresponding sub-list. We started the array `daytab` with a column of zero so that month numbers can run from the natural 1 to 12 instead of 0 to 11. Since space is not at a premium here, this is clearer than adjusting the indices. 
 数组用花括号中的初始值列表进行初始化；二维数组的每一行由对应的子列表初始化。我们让数组 `daytab` 的第 0 列为 0，这样月份号就可以自然地从 1 到 12，而不是 0 到 11。由于这里并不缺存储空间，这种做法比调整下标更清晰。
@@ -1013,7 +1014,7 @@ int *daytab[13]
 ```
 
 is an array of 13 pointers to integers. More generally, only the first dimension (subscript) of an array is free; all the others have to be specified. 
-这种写法说明参数是指向“由 13 个 `int` 组成的数组”的指针。圆括号是必需的，因为 `[]` 的优先级高于 `*`。如果没有圆括号，声明 `int *daytab[13]` 的含义就变成了：一个包含 13 个指向 `int` 的指针的数组。更一般地说，只有数组的第一维（下标）可以省略，其余各维都必须明确写出。
+这种写法说明参数是指向“由 13 个 `int` 组成的数组”的指针。圆括号是必需的，因为 `[]` 的优先级高于 `*`。如果没有圆括号，声明 `int *daytab[13]` 的含义就变成了：一个包含 13 个指向 `int` 的指针的数组。更一般地说，**只有数组的第一维（下标）可以省略，其余各维都必须明确写出**。
 
 Section 5.12 has a further discussion of complicated declarations. 
 5.12 节将进一步讨论复杂的声明。
@@ -1060,6 +1061,18 @@ int *b[10];
 
 then `a[3][4]` and `b[3][4]` are both syntactically legal references to a single `int`. But `a` is a true two-dimensional array: 200 `int`-sized locations have been set aside, and the conventional rectangular subscript calculation `20 * row +col` is used to find the element `a[row,col]`. For `b`, however, the definition only allocates 10 pointers and does not initialize them; initialization must be done explicitly, either statically or with code. Assuming that each element of `b` does point to a twenty-element array, then there will be 200 `int`s set aside, plus ten cells for the pointers. The important advantage of the pointer array is that the rows of the array may be of different lengths. That is, each element of `b` need not point to a twenty-element vector; some may point to two elements, some to fifty, and some to none at all. 
 `a[3][4]` 和 `b[3][4]` 在语法上都是合法地引用一个 `int`。但 `a` 是一个真正的二维数组：它分配了 200 个 `int` 大小的存储空间，并通过常规的矩形下标计算公式 `20 * row + col` 来定位元素 `a[row, col]`。而对于 `b`，定义只分配了 10 个指针且未对它们初始化；初始化必须显式进行，可以静态进行，也可以通过代码进行。假定 `b` 的每个元素都指向一个具有 20 个元素的数组，那么就会分配 200 个 `int` 的存储空间，外加 10 个指针单元。指针数组的重要优势在于：数组的各行长度可以不同。也就是说，`b` 的每个元素不必都指向一个 20 个元素的向量；有的可以指向 2 个元素，有的指向 50 个，有的则什么也不指向。
+
+>  `*` 修饰的是**每个数组元素**，不是 `b` 这个数组整体。`b` 本身不是指针，它是数组；它的元素才是指针。
+>  ```c
+>  b[10]        // b 是一个数组，有 10 个元素
+>  int *        // 每个元素是 int 指针
+>  ```
+>  所以
+>  ```c
+>  int a[10][20];
+>  int *b[10];
+>  ```
+>  `a` 是 10 行 × 20 列的二维数组，`b` 是包含 10 个 `int *` 指针的数组。两者第一维都是 10，所以后面才会说 `b` “只分配了 10 个指针”，并且假定每个指针指向一个 20 元素的数组时，总共是 “200 个 `int` 外加 10 个指针单元”。
 
 ```c
 char *name[] = { "Illegal month", "Jan", "Feb", "Mar" }; 
@@ -1479,7 +1492,7 @@ Although truly complicated declarations rarely arise in practice, it is importan
 The first, `dcl`, is the more complex. It converts a C declaration into a word description, as in these examples: 
 第一个程序 `dcl` 更复杂一些。它把 C 声明转换成文字描述，例如：
 
-```txt
+```c
 char **argv
     argv: pointer to char
 int (*daytab)[13]
@@ -1501,7 +1514,7 @@ char (*(*x[3])))[5]
 `dcl` is based on the grammar that specifies a declarator, which is spelled out precisely in Appendix A, Section 8.5; this is a simplified form: 
 `dcl` 程序基于指定声明符（declarator）的文法，该文法在附录 A 的 8.5 节中有精确描述；下面是其简化形式：
 
-```txt
+```c
 dcl: optional * 's direct-dcl
 direct-dcl name
 (dcl)
@@ -1697,3 +1710,13 @@ Exercise 5-19. Modify `undcl` so that it does not add redundant parentheses to d
 
 Exercise 5-20. Expand `dcl` to handle declarations with function argument types, qualifiers like `const`, and so on. 
 练习 5-20. 扩展 `dcl`，使它能处理带函数参数类型和 `const` 之类限定符的声明。
+
+ > | 写法 | 先结合的 | x 的身份 |
+ > |---|---|---|
+ > | `int *x[3]` | `x[3]` | 数组（元素是指针） |
+ > | `int (*x)[3]` | `*x` | 指针（指向数组） |
+ > | `int *f()` | `f()` | 函数（返回指针） |
+ > | `int (*f)()` | `*f` | 指针（指向函数） |
+ > | `int (*x[3])[5]` | `x[3]` | 数组（元素是指针，指向 5 个 int 的数组） |
+ > 
+ > 我的口诀：先结合的代表身份！比如`int *x[3]`代表`x`是数组（右先结合），然后是什么数组呢，是里面每一个都是`int *`的数组；再看`int (*x)[3]`代表`x`是指针，是什么指针呢，只能是一个指向`int[3]`的指针。

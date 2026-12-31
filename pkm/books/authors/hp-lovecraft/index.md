@@ -2,7 +2,7 @@
 title: H.P.洛夫克拉夫特
 tags:
   - catalog
-date: 2026-12-29
+date: 2026-12-31
 comment:
 ---
 
@@ -12,7 +12,7 @@ comment:
 > - 生卒：1890–1937
 > - 国籍/朝代：美国·20世纪
 > - 体裁/流派：小说、恐怖
-> - 书目数：34
+> - 书目数：103
 
 > 他让“宇宙并不在乎人类”这句话变成了二十世纪最有影响力的恐怖。
 
@@ -48,7 +48,7 @@ comment:
 口径：
 
 - **103 篇**存世的散文小说相关作品：成年后独立创作 **64 篇**、少年习作 **6 篇**、署名合著/代笔修订 **33 篇**。
-- 作品题名链接到 HPL Archive 的英文原文；「书单条目」列链接到本库已有书页，「—」表示暂无单独条目，**不表示该作不存在或未出版**。
+- 作品题名链接到 HPL Archive 的英文原文；「书单条目」列链接到本库书页。此前缺页的 69 篇已于 2026-12-31 补齐，当前 103 篇均有对应条目。
 - 已佚作品、伪托之作和弃稿另版不列入正文，说明见表后。
 - 本页只列小说及小说性短篇；诗歌、文学评论、科普、游记、随笔与书信见“其他写作”。
 
@@ -58,79 +58,79 @@ comment:
 
 | 写作年 | 作品（原文题名） | 书单条目 |
 |---|---|---|
-| 1897 | [The Little Glass Bottle](https://www.hplovecraft.com/writings/fiction/lgb.aspx) | — |
-| 1898 | [The Secret Cave or John Lees Adventure](https://www.hplovecraft.com/writings/fiction/sc.aspx) | — |
-| 1898 | [The Mystery of the Grave-Yard](https://www.hplovecraft.com/writings/fiction/mg.aspx) | — |
-| 1902 | [The Mysterious Ship](https://www.hplovecraft.com/writings/fiction/mys.aspx) | — |
-| 1905 | [The Beast in the Cave](https://www.hplovecraft.com/writings/fiction/bc.aspx) | — |
-| 1908 | [The Alchemist](https://www.hplovecraft.com/writings/fiction/a.aspx) | — |
+| 1897 | [The Little Glass Bottle](https://www.hplovecraft.com/writings/fiction/lgb.aspx) | [The Little Glass Bottle](the-little-glass-bottle/README.md) |
+| 1898 | [The Secret Cave or John Lees Adventure](https://www.hplovecraft.com/writings/fiction/sc.aspx) | [The Secret Cave or John Lees Adventure](the-secret-cave-or-john-lees-adventure/README.md) |
+| 1898 | [The Mystery of the Grave-Yard](https://www.hplovecraft.com/writings/fiction/mg.aspx) | [The Mystery of the Grave-Yard](the-mystery-of-the-grave-yard/README.md) |
+| 1902 | [The Mysterious Ship](https://www.hplovecraft.com/writings/fiction/mys.aspx) | [The Mysterious Ship](the-mysterious-ship/README.md) |
+| 1905 | [The Beast in the Cave](https://www.hplovecraft.com/writings/fiction/bc.aspx) | [The Beast in the Cave](the-beast-in-the-cave/README.md) |
+| 1908 | [The Alchemist](https://www.hplovecraft.com/writings/fiction/a.aspx) | [The Alchemist](the-alchemist/README.md) |
 
 ### 成年后独立创作（1917–1935）
 
 | 写作年 | 作品（原文题名） | 书单条目 |
 |---|---|---|
-| 1917 | [The Tomb](https://www.hplovecraft.com/writings/fiction/t.aspx) | — |
+| 1917 | [The Tomb](https://www.hplovecraft.com/writings/fiction/t.aspx) | [The Tomb](the-tomb/README.md) |
 | 1917 | [Dagon](https://www.hplovecraft.com/writings/fiction/d.aspx) | [《大衮》](dagon/README.md) |
-| 1917 | [A Reminiscence of Dr. Samuel Johnson](https://www.hplovecraft.com/writings/fiction/rdsj.aspx) | — |
-| 1917 | [Sweet Ermengarde](https://www.hplovecraft.com/writings/fiction/se.aspx) | — |
+| 1917 | [A Reminiscence of Dr. Samuel Johnson](https://www.hplovecraft.com/writings/fiction/rdsj.aspx) | [A Reminiscence of Dr. Samuel Johnson](a-reminiscence-of-dr-samuel-johnson/README.md) |
+| 1917 | [Sweet Ermengarde](https://www.hplovecraft.com/writings/fiction/se.aspx) | [Sweet Ermengarde](sweet-ermengarde/README.md) |
 | 1918 | [Polaris](https://www.hplovecraft.com/writings/fiction/p.aspx) | [《北极星》](polaris/README.md) |
-| 1919 | [Beyond the Wall of Sleep](https://www.hplovecraft.com/writings/fiction/bws.aspx) | — |
+| 1919 | [Beyond the Wall of Sleep](https://www.hplovecraft.com/writings/fiction/bws.aspx) | [Beyond the Wall of Sleep](beyond-the-wall-of-sleep/README.md) |
 | 1919 | [Memory](https://www.hplovecraft.com/writings/fiction/m.aspx) | [《记忆》](memory/README.md) |
-| 1919 | [Old Bugs](https://www.hplovecraft.com/writings/fiction/ob.aspx) | — |
-| 1919 | [The Transition of Juan Romero](https://www.hplovecraft.com/writings/fiction/tjr.aspx) | — |
+| 1919 | [Old Bugs](https://www.hplovecraft.com/writings/fiction/ob.aspx) | [Old Bugs](old-bugs/README.md) |
+| 1919 | [The Transition of Juan Romero](https://www.hplovecraft.com/writings/fiction/tjr.aspx) | [The Transition of Juan Romero](the-transition-of-juan-romero/README.md) |
 | 1919 | [The White Ship](https://www.hplovecraft.com/writings/fiction/ws.aspx) | [《白船》](white-ship/README.md) |
 | 1919 | [The Doom That Came to Sarnath](https://www.hplovecraft.com/writings/fiction/ds.aspx) | [《降临在萨尔纳斯的灾殃》](doom-that-came-to-sarnath/README.md) |
-| 1919 | [The Statement of Randolph Carter](https://www.hplovecraft.com/writings/fiction/src.aspx) | — |
+| 1919 | [The Statement of Randolph Carter](https://www.hplovecraft.com/writings/fiction/src.aspx) | [The Statement of Randolph Carter](the-statement-of-randolph-carter/README.md) |
 | 1920 | [The Terrible Old Man](https://www.hplovecraft.com/writings/fiction/tom.aspx) | [《可怕的老人》](terrible-old-man/README.md) |
-| 1920 | [The Tree](https://www.hplovecraft.com/writings/fiction/tr.aspx) | — |
+| 1920 | [The Tree](https://www.hplovecraft.com/writings/fiction/tr.aspx) | [The Tree](the-tree/README.md) |
 | 1920 | [The Cats of Ulthar](https://www.hplovecraft.com/writings/fiction/cu.aspx) | [《乌撒的猫》](cats-of-ulthar/README.md) |
 | 1920 | [The Temple](https://www.hplovecraft.com/writings/fiction/te.aspx) | [《神殿》](temple/README.md) |
 | 1920 | [Facts concerning the Late Arthur Jermyn and His Family](https://www.hplovecraft.com/writings/fiction/faj.aspx) | [《关于已故亚瑟·杰尔敏及其家系的事实》](facts-concerning-the-late-arthur-jermyn-and-his-family/README.md) |
-| 1920 | [The Street](https://www.hplovecraft.com/writings/fiction/s.aspx) | — |
+| 1920 | [The Street](https://www.hplovecraft.com/writings/fiction/s.aspx) | [The Street](the-street/README.md) |
 | 1920 | [Celephaïs](https://www.hplovecraft.com/writings/fiction/c.aspx) | [《塞勒菲斯》](celephais/README.md) |
-| 1920 | [From Beyond](https://www.hplovecraft.com/writings/fiction/fb.aspx) | — |
+| 1920 | [From Beyond](https://www.hplovecraft.com/writings/fiction/fb.aspx) | [From Beyond](from-beyond/README.md) |
 | 1920 | [Nyarlathotep](https://www.hplovecraft.com/writings/fiction/n.aspx) | [《奈亚拉托提普》](nyarlathotep/README.md) |
-| 1920 | [The Picture in the House](https://www.hplovecraft.com/writings/fiction/ph.aspx) | — |
+| 1920 | [The Picture in the House](https://www.hplovecraft.com/writings/fiction/ph.aspx) | [The Picture in the House](the-picture-in-the-house/README.md) |
 | 1920–21 | [Ex Oblivione](https://www.hplovecraft.com/writings/fiction/eo.aspx) | [《来自遗忘》](ex-oblivione/README.md) |
 | 1921 | [The Nameless City](https://www.hplovecraft.com/writings/fiction/nc.aspx) | [《无名之城》](nameless-city/README.md) |
 | 1921 | [The Quest of Iranon](https://www.hplovecraft.com/writings/fiction/qi.aspx) | [《伊拉农的探求》](quest-of-iranon/README.md) |
-| 1921 | [The Moon-Bog](https://www.hplovecraft.com/writings/fiction/mb.aspx) | — |
+| 1921 | [The Moon-Bog](https://www.hplovecraft.com/writings/fiction/mb.aspx) | [The Moon-Bog](the-moon-bog/README.md) |
 | 1921 | [The Outsider](https://www.hplovecraft.com/writings/fiction/o.aspx) | [《异乡人》](outsider/README.md) |
 | 1921 | [The Other Gods](https://www.hplovecraft.com/writings/fiction/og.aspx) | [《蕃神》](other-gods/README.md) |
-| 1921 | [The Music of Erich Zann](https://www.hplovecraft.com/writings/fiction/mez.aspx) | — |
-| 1921–22 | [Herbert West—Reanimator](https://www.hplovecraft.com/writings/fiction/hwr.aspx) | — |
+| 1921 | [The Music of Erich Zann](https://www.hplovecraft.com/writings/fiction/mez.aspx) | [The Music of Erich Zann](the-music-of-erich-zann/README.md) |
+| 1921–22 | [Herbert West—Reanimator](https://www.hplovecraft.com/writings/fiction/hwr.aspx) | [Herbert West—Reanimator](herbert-west-reanimator/README.md) |
 | 1922 | [Hypnos](https://www.hplovecraft.com/writings/fiction/hy.aspx) | [《修普诺斯》](hypnos/README.md) |
-| 1922 | [What the Moon Brings](https://www.hplovecraft.com/writings/fiction/wmb.aspx) | — |
+| 1922 | [What the Moon Brings](https://www.hplovecraft.com/writings/fiction/wmb.aspx) | [What the Moon Brings](what-the-moon-brings/README.md) |
 | 1922 | [Azathoth](https://www.hplovecraft.com/writings/fiction/az.aspx) | [《阿撒托斯》](azathoth/README.md) |
-| 1922 | [The Hound](https://www.hplovecraft.com/writings/fiction/h.aspx) | — |
-| 1922 | [The Lurking Fear](https://www.hplovecraft.com/writings/fiction/lf.aspx) | — |
+| 1922 | [The Hound](https://www.hplovecraft.com/writings/fiction/h.aspx) | [The Hound](the-hound/README.md) |
+| 1922 | [The Lurking Fear](https://www.hplovecraft.com/writings/fiction/lf.aspx) | [The Lurking Fear](the-lurking-fear/README.md) |
 | 1923 | [The Rats in the Walls](https://www.hplovecraft.com/writings/fiction/rw.aspx) | [《墙中之鼠》](rats-in-the-walls/README.md) |
-| 1923 | [The Unnamable](https://www.hplovecraft.com/writings/fiction/u.aspx) | — |
+| 1923 | [The Unnamable](https://www.hplovecraft.com/writings/fiction/u.aspx) | [The Unnamable](the-unnamable/README.md) |
 | 1923 | [The Festival](https://www.hplovecraft.com/writings/fiction/f.aspx) | [《魔宴》](festival/README.md) |
-| 1924 | [The Shunned House](https://www.hplovecraft.com/writings/fiction/sh.aspx) | — |
+| 1924 | [The Shunned House](https://www.hplovecraft.com/writings/fiction/sh.aspx) | [The Shunned House](the-shunned-house/README.md) |
 | 1925 | [The Horror at Red Hook](https://www.hplovecraft.com/writings/fiction/hrh.aspx) | [《雷德胡克的恐怖》](horror-at-red-hook/README.md) |
-| 1925 | [He](https://www.hplovecraft.com/writings/fiction/he.aspx) | — |
-| 1925 | [In the Vault](https://www.hplovecraft.com/writings/fiction/iv.aspx) | — |
-| 1926 | [The Descendant](https://www.hplovecraft.com/writings/fiction/de.aspx) | — |
-| 1926 | [Cool Air](https://www.hplovecraft.com/writings/fiction/ca.aspx) | — |
+| 1925 | [He](https://www.hplovecraft.com/writings/fiction/he.aspx) | [He](he/README.md) |
+| 1925 | [In the Vault](https://www.hplovecraft.com/writings/fiction/iv.aspx) | [In the Vault](in-the-vault/README.md) |
+| 1926 | [The Descendant](https://www.hplovecraft.com/writings/fiction/de.aspx) | [The Descendant](the-descendant/README.md) |
+| 1926 | [Cool Air](https://www.hplovecraft.com/writings/fiction/ca.aspx) | [Cool Air](cool-air/README.md) |
 | 1926 | [The Call of Cthulhu](https://www.hplovecraft.com/writings/fiction/cc.aspx) | [《克苏鲁的呼唤》](call-of-cthulhu/README.md) |
 | 1926 | [Pickman’s Model](https://www.hplovecraft.com/writings/fiction/pm.aspx) | [《皮克曼的模特》](pickmans-model/README.md) |
 | 1926 | [The Silver Key](https://www.hplovecraft.com/writings/fiction/sk.aspx) | [《银钥匙》](silver-key/README.md) |
 | 1926 | [The Strange High House in the Mist](https://www.hplovecraft.com/writings/fiction/shh.aspx) | [《雾中怪屋》](strange-high-house-in-the-mist/README.md) |
 | 1926–27 | [The Dream-Quest of Unknown Kadath](https://www.hplovecraft.com/writings/fiction/dq.aspx) | [《梦寻秘境卡达斯》](dream-quest-of-unknown-kadath/README.md) |
-| 1927 | [The Case of Charles Dexter Ward](https://www.hplovecraft.com/writings/fiction/cdw.aspx) | — |
-| 1927 | [The Colour out of Space](https://www.hplovecraft.com/writings/fiction/cs.aspx) | — |
-| 1927 | [The Very Old Folk](https://www.hplovecraft.com/writings/fiction/vof.aspx) | — |
-| 1927 | [History of the Necronomicon](https://www.hplovecraft.com/writings/fiction/hn.aspx) | — |
-| 1928 | [Ibid](https://www.hplovecraft.com/writings/fiction/ibid.aspx) | — |
+| 1927 | [The Case of Charles Dexter Ward](https://www.hplovecraft.com/writings/fiction/cdw.aspx) | [The Case of Charles Dexter Ward](the-case-of-charles-dexter-ward/README.md) |
+| 1927 | [The Colour out of Space](https://www.hplovecraft.com/writings/fiction/cs.aspx) | [The Colour out of Space](the-colour-out-of-space/README.md) |
+| 1927 | [The Very Old Folk](https://www.hplovecraft.com/writings/fiction/vof.aspx) | [The Very Old Folk](the-very-old-folk/README.md) |
+| 1927 | [History of the Necronomicon](https://www.hplovecraft.com/writings/fiction/hn.aspx) | [History of the Necronomicon](history-of-the-necronomicon/README.md) |
+| 1928 | [Ibid](https://www.hplovecraft.com/writings/fiction/ibid.aspx) | [Ibid](ibid/README.md) |
 | 1928 | [The Dunwich Horror](https://www.hplovecraft.com/writings/fiction/dh.aspx) | [《敦威治恐怖事件》](dunwich-horror/README.md) |
 | 1930 | [The Whisperer in Darkness](https://www.hplovecraft.com/writings/fiction/wid.aspx) | [《黑暗中的低语》](whisperer-in-darkness/README.md) |
 | 1931 | [At the Mountains of Madness](https://www.hplovecraft.com/writings/fiction/mm.aspx) | [《疯狂的山脉》](mountains-of-madness/README.md) |
 | 1931 | [The Shadow over Innsmouth](https://www.hplovecraft.com/writings/fiction/soi.aspx) | [《印斯茅斯的阴霾》](shadow-over-innsmouth/README.md) |
 | 1932 | [The Dreams in the Witch House](https://www.hplovecraft.com/writings/fiction/dwh.aspx) | [《魔女屋中之梦》](dreams-in-the-witch-house/README.md) |
-| 1933 | [The Thing on the Doorstep](https://www.hplovecraft.com/writings/fiction/td.aspx) | — |
-| 1933 | [The Evil Clergyman](https://www.hplovecraft.com/writings/fiction/ec.aspx) | — |
-| 1933 | [The Book](https://www.hplovecraft.com/writings/fiction/b.aspx) | — |
+| 1933 | [The Thing on the Doorstep](https://www.hplovecraft.com/writings/fiction/td.aspx) | [The Thing on the Doorstep](the-thing-on-the-doorstep/README.md) |
+| 1933 | [The Evil Clergyman](https://www.hplovecraft.com/writings/fiction/ec.aspx) | [The Evil Clergyman](the-evil-clergyman/README.md) |
+| 1933 | [The Book](https://www.hplovecraft.com/writings/fiction/b.aspx) | [The Book](the-book/README.md) |
 | 1934–35 | [The Shadow out of Time](https://www.hplovecraft.com/writings/fiction/sot.aspx) | [《超越时间之影》](shadow-out-of-time/README.md) |
 | 1935 | [The Haunter of the Dark](https://www.hplovecraft.com/writings/fiction/hd.aspx) | [《夜魔》](haunter-of-the-dark/README.md) |
 
@@ -141,38 +141,38 @@ comment:
 | 写作年 | 作品（原文题名） | 合作署名 | 书单条目 |
 |---|---|---|---|
 | 1918–19 | [The Green Meadow](https://www.hplovecraft.com/writings/fiction/gm.aspx) | Winifred V. Jackson | [《绿色草原》](green-meadow/README.md) |
-| 1920 | [Poetry and the Gods](https://www.hplovecraft.com/writings/fiction/pg.aspx) | Anna Helen Crofts | — |
-| 1920–21 | [The Crawling Chaos](https://www.hplovecraft.com/writings/fiction/crc.aspx) | Winifred V. Jackson | — |
-| 1922 | [The Horror at Martin’s Beach](https://www.hplovecraft.com/writings/fiction/hmb.aspx) | Sonia H. Greene | — |
-| 1923 | [Ashes](https://www.hplovecraft.com/writings/fiction/as.aspx) | C. M. Eddy, Jr. | — |
-| 1923 | [The Ghost-Eater](https://www.hplovecraft.com/writings/fiction/ge.aspx) | C. M. Eddy, Jr. | — |
-| 1923 | [The Loved Dead](https://www.hplovecraft.com/writings/fiction/ld.aspx) | C. M. Eddy, Jr. | — |
-| 1924 | [Deaf, Dumb, and Blind](https://www.hplovecraft.com/writings/fiction/ddb.aspx) | C. M. Eddy, Jr. | — |
-| 1924 | [Under the Pyramids](https://www.hplovecraft.com/writings/fiction/up.aspx) | Harry Houdini | — |
-| 1926 | [Two Black Bottles](https://www.hplovecraft.com/writings/fiction/tbb.aspx) | Wilfred Blanch Talman | — |
-| 1927 | [The Last Test](https://www.hplovecraft.com/writings/fiction/lt.aspx) | Adolphe de Castro | — |
-| 1928 | [The Curse of Yig](https://www.hplovecraft.com/writings/fiction/cy.aspx) | Zealia Bishop | — |
-| 1929 | [The Electric Executioner](https://www.hplovecraft.com/writings/fiction/ee.aspx) | Adolphe de Castro | — |
-| 1929–30 | [The Mound](https://www.hplovecraft.com/writings/fiction/mo.aspx) | Zealia Bishop | — |
-| 1930 | [Medusa’s Coil](https://www.hplovecraft.com/writings/fiction/mc.aspx) | Zealia Bishop | — |
-| 1931 | [The Trap](https://www.hplovecraft.com/writings/fiction/trap.aspx) | Henry S. Whitehead | — |
-| 1932 | [The Man of Stone](https://www.hplovecraft.com/writings/fiction/ms.aspx) | Hazel Heald | — |
-| 1932 | [The Horror in the Museum](https://www.hplovecraft.com/writings/fiction/hm.aspx) | Hazel Heald | — |
-| 1932–33 | [Through the Gates of the Silver Key](https://www.hplovecraft.com/writings/fiction/tgsk.aspx) | E. Hoffmann Price | — |
-| 1933 | [Winged Death](https://www.hplovecraft.com/writings/fiction/wd.aspx) | Hazel Heald | — |
-| 1933 | [Out of the Aeons](https://www.hplovecraft.com/writings/fiction/oa.aspx) | Hazel Heald | — |
-| 1933–35 | [The Horror in the Burying-Ground](https://www.hplovecraft.com/writings/fiction/hb.aspx) | Hazel Heald | — |
-| 1933 | [The Hoard of the Wizard-Beast](https://www.hplovecraft.com/writings/fiction/hwb.aspx) | R. H. Barlow | — |
-| 1933 | [The Slaying of the Monster](https://www.hplovecraft.com/writings/fiction/sm.aspx) | R. H. Barlow | — |
-| 1934 | [The Tree on the Hill](https://www.hplovecraft.com/writings/fiction/th.aspx) | Duane W. Rimel | — |
-| 1934 | [The Battle that Ended the Century](https://www.hplovecraft.com/writings/fiction/bec.aspx) | R. H. Barlow | — |
-| 1935 | [“Till A’ the Seas”](https://www.hplovecraft.com/writings/fiction/tas.aspx) | R.H. Barlow | — |
-| 1935 | [Collapsing Cosmoses](https://www.hplovecraft.com/writings/fiction/clc.aspx) | R.H. Barlow | — |
-| 1935 | [The Challenge from Beyond](https://www.hplovecraft.com/writings/fiction/cb.aspx) | C. L. Moore; A. Merritt; Robert E. Howard, and Frank Belknap Long | — |
-| 1935 | [The Disinterment](https://www.hplovecraft.com/writings/fiction/di.aspx) | Duane W. Rimel | — |
-| 1935 | [The Diary of Alonzo Typer](https://www.hplovecraft.com/writings/fiction/dat.aspx) | William Lumley | — |
-| 1936 | [In the Walls of Eryx](https://www.hplovecraft.com/writings/fiction/iwe.aspx) | Kenneth Sterling | — |
-| 1936 | [The Night Ocean](https://www.hplovecraft.com/writings/fiction/no.aspx) | R.H. Barlow | — |
+| 1920 | [Poetry and the Gods](https://www.hplovecraft.com/writings/fiction/pg.aspx) | Anna Helen Crofts | [Poetry and the Gods](poetry-and-the-gods/README.md) |
+| 1920–21 | [The Crawling Chaos](https://www.hplovecraft.com/writings/fiction/crc.aspx) | Winifred V. Jackson | [The Crawling Chaos](the-crawling-chaos/README.md) |
+| 1922 | [The Horror at Martin’s Beach](https://www.hplovecraft.com/writings/fiction/hmb.aspx) | Sonia H. Greene | [The Horror at Martin’s Beach](the-horror-at-martins-beach/README.md) |
+| 1923 | [Ashes](https://www.hplovecraft.com/writings/fiction/as.aspx) | C. M. Eddy, Jr. | [Ashes](ashes/README.md) |
+| 1923 | [The Ghost-Eater](https://www.hplovecraft.com/writings/fiction/ge.aspx) | C. M. Eddy, Jr. | [The Ghost-Eater](the-ghost-eater/README.md) |
+| 1923 | [The Loved Dead](https://www.hplovecraft.com/writings/fiction/ld.aspx) | C. M. Eddy, Jr. | [The Loved Dead](the-loved-dead/README.md) |
+| 1924 | [Deaf, Dumb, and Blind](https://www.hplovecraft.com/writings/fiction/ddb.aspx) | C. M. Eddy, Jr. | [Deaf, Dumb, and Blind](deaf-dumb-and-blind/README.md) |
+| 1924 | [Under the Pyramids](https://www.hplovecraft.com/writings/fiction/up.aspx) | Harry Houdini | [Under the Pyramids](under-the-pyramids/README.md) |
+| 1926 | [Two Black Bottles](https://www.hplovecraft.com/writings/fiction/tbb.aspx) | Wilfred Blanch Talman | [Two Black Bottles](two-black-bottles/README.md) |
+| 1927 | [The Last Test](https://www.hplovecraft.com/writings/fiction/lt.aspx) | Adolphe de Castro | [The Last Test](the-last-test/README.md) |
+| 1928 | [The Curse of Yig](https://www.hplovecraft.com/writings/fiction/cy.aspx) | Zealia Bishop | [The Curse of Yig](the-curse-of-yig/README.md) |
+| 1929 | [The Electric Executioner](https://www.hplovecraft.com/writings/fiction/ee.aspx) | Adolphe de Castro | [The Electric Executioner](the-electric-executioner/README.md) |
+| 1929–30 | [The Mound](https://www.hplovecraft.com/writings/fiction/mo.aspx) | Zealia Bishop | [The Mound](the-mound/README.md) |
+| 1930 | [Medusa’s Coil](https://www.hplovecraft.com/writings/fiction/mc.aspx) | Zealia Bishop | [Medusa’s Coil](medusas-coil/README.md) |
+| 1931 | [The Trap](https://www.hplovecraft.com/writings/fiction/trap.aspx) | Henry S. Whitehead | [The Trap](the-trap/README.md) |
+| 1932 | [The Man of Stone](https://www.hplovecraft.com/writings/fiction/ms.aspx) | Hazel Heald | [The Man of Stone](the-man-of-stone/README.md) |
+| 1932 | [The Horror in the Museum](https://www.hplovecraft.com/writings/fiction/hm.aspx) | Hazel Heald | [The Horror in the Museum](the-horror-in-the-museum/README.md) |
+| 1932–33 | [Through the Gates of the Silver Key](https://www.hplovecraft.com/writings/fiction/tgsk.aspx) | E. Hoffmann Price | [Through the Gates of the Silver Key](through-the-gates-of-the-silver-key/README.md) |
+| 1933 | [Winged Death](https://www.hplovecraft.com/writings/fiction/wd.aspx) | Hazel Heald | [Winged Death](winged-death/README.md) |
+| 1933 | [Out of the Aeons](https://www.hplovecraft.com/writings/fiction/oa.aspx) | Hazel Heald | [Out of the Aeons](out-of-the-aeons/README.md) |
+| 1933–35 | [The Horror in the Burying-Ground](https://www.hplovecraft.com/writings/fiction/hb.aspx) | Hazel Heald | [The Horror in the Burying-Ground](the-horror-in-the-burying-ground/README.md) |
+| 1933 | [The Hoard of the Wizard-Beast](https://www.hplovecraft.com/writings/fiction/hwb.aspx) | R. H. Barlow | [The Hoard of the Wizard-Beast](the-hoard-of-the-wizard-beast/README.md) |
+| 1933 | [The Slaying of the Monster](https://www.hplovecraft.com/writings/fiction/sm.aspx) | R. H. Barlow | [The Slaying of the Monster](the-slaying-of-the-monster/README.md) |
+| 1934 | [The Tree on the Hill](https://www.hplovecraft.com/writings/fiction/th.aspx) | Duane W. Rimel | [The Tree on the Hill](the-tree-on-the-hill/README.md) |
+| 1934 | [The Battle that Ended the Century](https://www.hplovecraft.com/writings/fiction/bec.aspx) | R. H. Barlow | [The Battle that Ended the Century](the-battle-that-ended-the-century/README.md) |
+| 1935 | [“Till A’ the Seas”](https://www.hplovecraft.com/writings/fiction/tas.aspx) | R.H. Barlow | [“Till A’ the Seas”](till-a-the-seas/README.md) |
+| 1935 | [Collapsing Cosmoses](https://www.hplovecraft.com/writings/fiction/clc.aspx) | R.H. Barlow | [Collapsing Cosmoses](collapsing-cosmoses/README.md) |
+| 1935 | [The Challenge from Beyond](https://www.hplovecraft.com/writings/fiction/cb.aspx) | C. L. Moore; A. Merritt; Robert E. Howard, and Frank Belknap Long | [The Challenge from Beyond](the-challenge-from-beyond/README.md) |
+| 1935 | [The Disinterment](https://www.hplovecraft.com/writings/fiction/di.aspx) | Duane W. Rimel | [The Disinterment](the-disinterment/README.md) |
+| 1935 | [The Diary of Alonzo Typer](https://www.hplovecraft.com/writings/fiction/dat.aspx) | William Lumley | [The Diary of Alonzo Typer](the-diary-of-alonzo-typer/README.md) |
+| 1936 | [In the Walls of Eryx](https://www.hplovecraft.com/writings/fiction/iwe.aspx) | Kenneth Sterling | [In the Walls of Eryx](in-the-walls-of-eryx/README.md) |
+| 1936 | [The Night Ocean](https://www.hplovecraft.com/writings/fiction/no.aspx) | R.H. Barlow | [The Night Ocean](the-night-ocean/README.md) |
 
 ### 不计入上表的条目
 
@@ -242,3 +242,72 @@ comment:
 - [雾中怪屋](strange-high-house-in-the-mist/README.md)
 - [银钥匙](silver-key/README.md)
 - [梦寻秘境卡达斯](dream-quest-of-unknown-kadath/README.md)
+- [The Little Glass Bottle](the-little-glass-bottle/README.md)
+- [The Secret Cave or John Lees Adventure](the-secret-cave-or-john-lees-adventure/README.md)
+- [The Mystery of the Grave-Yard](the-mystery-of-the-grave-yard/README.md)
+- [The Mysterious Ship](the-mysterious-ship/README.md)
+- [The Beast in the Cave](the-beast-in-the-cave/README.md)
+- [The Alchemist](the-alchemist/README.md)
+- [The Tomb](the-tomb/README.md)
+- [A Reminiscence of Dr. Samuel Johnson](a-reminiscence-of-dr-samuel-johnson/README.md)
+- [Sweet Ermengarde](sweet-ermengarde/README.md)
+- [Beyond the Wall of Sleep](beyond-the-wall-of-sleep/README.md)
+- [Old Bugs](old-bugs/README.md)
+- [The Transition of Juan Romero](the-transition-of-juan-romero/README.md)
+- [The Statement of Randolph Carter](the-statement-of-randolph-carter/README.md)
+- [The Tree](the-tree/README.md)
+- [The Street](the-street/README.md)
+- [From Beyond](from-beyond/README.md)
+- [The Picture in the House](the-picture-in-the-house/README.md)
+- [The Moon-Bog](the-moon-bog/README.md)
+- [The Music of Erich Zann](the-music-of-erich-zann/README.md)
+- [Herbert West—Reanimator](herbert-west-reanimator/README.md)
+- [What the Moon Brings](what-the-moon-brings/README.md)
+- [The Hound](the-hound/README.md)
+- [The Lurking Fear](the-lurking-fear/README.md)
+- [The Unnamable](the-unnamable/README.md)
+- [The Shunned House](the-shunned-house/README.md)
+- [He](he/README.md)
+- [In the Vault](in-the-vault/README.md)
+- [The Descendant](the-descendant/README.md)
+- [Cool Air](cool-air/README.md)
+- [The Case of Charles Dexter Ward](the-case-of-charles-dexter-ward/README.md)
+- [The Colour out of Space](the-colour-out-of-space/README.md)
+- [The Very Old Folk](the-very-old-folk/README.md)
+- [History of the Necronomicon](history-of-the-necronomicon/README.md)
+- [Ibid](ibid/README.md)
+- [The Thing on the Doorstep](the-thing-on-the-doorstep/README.md)
+- [The Evil Clergyman](the-evil-clergyman/README.md)
+- [The Book](the-book/README.md)
+- [Poetry and the Gods](poetry-and-the-gods/README.md)
+- [The Crawling Chaos](the-crawling-chaos/README.md)
+- [The Horror at Martin’s Beach](the-horror-at-martins-beach/README.md)
+- [Ashes](ashes/README.md)
+- [The Ghost-Eater](the-ghost-eater/README.md)
+- [The Loved Dead](the-loved-dead/README.md)
+- [Deaf, Dumb, and Blind](deaf-dumb-and-blind/README.md)
+- [Under the Pyramids](under-the-pyramids/README.md)
+- [Two Black Bottles](two-black-bottles/README.md)
+- [The Last Test](the-last-test/README.md)
+- [The Curse of Yig](the-curse-of-yig/README.md)
+- [The Electric Executioner](the-electric-executioner/README.md)
+- [The Mound](the-mound/README.md)
+- [Medusa’s Coil](medusas-coil/README.md)
+- [The Trap](the-trap/README.md)
+- [The Man of Stone](the-man-of-stone/README.md)
+- [The Horror in the Museum](the-horror-in-the-museum/README.md)
+- [Through the Gates of the Silver Key](through-the-gates-of-the-silver-key/README.md)
+- [Winged Death](winged-death/README.md)
+- [Out of the Aeons](out-of-the-aeons/README.md)
+- [The Horror in the Burying-Ground](the-horror-in-the-burying-ground/README.md)
+- [The Hoard of the Wizard-Beast](the-hoard-of-the-wizard-beast/README.md)
+- [The Slaying of the Monster](the-slaying-of-the-monster/README.md)
+- [The Tree on the Hill](the-tree-on-the-hill/README.md)
+- [The Battle that Ended the Century](the-battle-that-ended-the-century/README.md)
+- [“Till A’ the Seas”](till-a-the-seas/README.md)
+- [Collapsing Cosmoses](collapsing-cosmoses/README.md)
+- [The Challenge from Beyond](the-challenge-from-beyond/README.md)
+- [The Disinterment](the-disinterment/README.md)
+- [The Diary of Alonzo Typer](the-diary-of-alonzo-typer/README.md)
+- [In the Walls of Eryx](in-the-walls-of-eryx/README.md)
+- [The Night Ocean](the-night-ocean/README.md)
